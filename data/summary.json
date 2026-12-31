@@ -5,38 +5,47 @@
   "repo": "longswordmanmk-byte/Psychomotorik_activity",
   "repoUrl": "https://github.com/longswordmanmk-byte/Psychomotorik_activity",
   "liveUrl": "https://longswordmanmk-byte.github.io/Psychomotorik_activity/",
-  "builtAt": "2026-12-28",
-  "dataVersion": "v2.1 (2026-12-28)",
-  "counts": {
-   "activities": 256,
-   "subitems": 26,
-   "subitemsOk": 26,
-   "blogs": 4,
-   "sources": 30,
-   "t3적합": 213,
-   "t3변형": 41,
-   "t3타연령": 2,
-   "origins": {
-    "v1.0": 100,
-    "v2.0": 56,
-    "v2.1": 100
-   },
-   "status": {
-    "완료": 2,
-    "대기": 254
-   },
-   "sourceSeen": 1652
+  "builtAt": "2027-01-01",
+  "dataVersion": "v3.2 448선 완성 (2026-12-29 마스터)",
+  "dataFile": "심리운동_활동안_D1-D6_3단계계층_마스터목록_v3.2_448선완성_2026-12-29.xlsx",
+  "dataMd5": {
+   "심리운동_활동안_D1-D6_3단계계층_마스터목록_v3.2_448선완성_2026-12-29.xlsx": "13d739cb0a5af560f82db5fc5daf7d84",
+   "심리운동_활동안_D1-D6_3단계계층_마스터목록_v3.2_448선완성_2026-12-29.md": "043539598d5efd3ac3ff5be0c5373b5b",
+   "work_guides_v32/ledger.json": "b36947f3bae845fedb40c0841c22e28b"
   },
-  "sourcesMd5": {
-   "심리운동_활동안_D1-D6_하위항목연결_마스터목록_v2.1_2026-12-28.xlsx": "df4b520737e2e42e50654b03e63deb42",
-   "심리운동_활동안_D1-D6_하위항목연결_마스터목록_v2.1_2026-12-28.md": "578a1276a2a9287587f47a536c470981",
-   "블로그_심리운동활동안_신체경험_로봇놀이_가이드_v2_40분5단계.md": "ac806f384d9c2d4ac9c2ba58b51737b1",
-   "블로그_심리운동활동안_신체경험_카메라놀이_가이드_v2_40분5단계.md": "bcdea7ca25d6b845108b051fad2eb657",
-   "블로그_2027-1_국가장학금_psychomotor_dcu_업로드용.md": "4ad0e532d93effe670aef0fef5161cc8",
-   "블로그_2027-1_대구사이버대학교_장학혜택_psychomotor_dcu_업로드용.md": "b846d34245061fe5e0082222ee4d1d5b"
+  "counts": {
+   "activities": 448,
+   "mids": 18,
+   "subitems": 56,
+   "areas": 6,
+   "blogs": 4,
+   "sources": 48,
+   "t3적합": 400,
+   "t3변형": 46,
+   "t3타연령": 2,
+   "types": {
+    "독일·유럽 심리운동": 306,
+    "한국 심리운동": 79,
+    "누리과정 재설계(예외)": 63
+   },
+   "gubun": {
+    "v3.0 보존": 185,
+    "v3.1 신규": 200,
+    "v3.2 예외재설계": 63
+   },
+   "guides": 448,
+   "guidesV32": 440,
+   "guidesV21Blog": 8,
+   "guideBytes": 26283401,
+   "sourcesByType": {
+    "독일·유럽 심리운동": 33,
+    "한국 심리운동": 5,
+    "누리과정 재설계(예외)": 10
+   },
+   "subsOk16": 31
   },
   "supportRename": {
-   "rule": "근긴장 조절 → 신체 조절 (웹 북 빌드 데이터에만 적용, 원본 엑셀/MD 무수정)",
+   "rule": "핵심 지원요소(UI 라벨·칩·태그)의 '근긴장' 표현 → '신체 조절' (웹 북 빌드 데이터에만 적용, 원본 엑셀·MD 무수정)",
    "activities": [
     {
      "no": 1,
@@ -47,366 +56,1332 @@
      "no": 2,
      "before": "시각·근긴장 조절·신체도식·정지 균형·신뢰 경계",
      "after": "시각·신체 조절·신체도식·정지 균형·신뢰 경계"
+    },
+    {
+     "no": 7,
+     "before": "호흡 조절·근긴장 이완과 활성화·신체 감각·상상",
+     "after": "호흡 조절·신체 조절 이완과 활성화·신체 감각·상상"
+    },
+    {
+     "no": 22,
+     "before": "고유수용감각·근긴장 인식·신체 도식",
+     "after": "고유수용감각·신체 조절 인식·신체 도식"
+    },
+    {
+     "no": 32,
+     "before": "근긴장·방향 전환·자기조절·계획",
+     "after": "신체 조절·방향 전환·자기조절·계획"
     }
    ],
    "blogs": []
-  }
+  },
+  "legacyV21Map": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5,
+   "6": 6,
+   "7": 7,
+   "8": 8,
+   "9": 9,
+   "10": 10,
+   "11": 11,
+   "12": 12,
+   "13": 13,
+   "14": 14,
+   "15": 15,
+   "16": 16,
+   "17": 17,
+   "18": 18,
+   "19": 19,
+   "20": 20,
+   "21": 21,
+   "22": 22,
+   "23": 23,
+   "24": 24,
+   "25": 25,
+   "26": 26,
+   "27": 27,
+   "28": 28,
+   "29": 29,
+   "30": 30,
+   "31": 31,
+   "32": 32,
+   "33": 33,
+   "34": 34,
+   "35": 35,
+   "36": 36,
+   "37": 37,
+   "38": 38,
+   "39": 39,
+   "40": 40,
+   "41": 41,
+   "42": 42,
+   "43": 43,
+   "44": 44,
+   "45": 45,
+   "46": 46,
+   "47": 47,
+   "48": 48,
+   "49": 49,
+   "50": 50,
+   "51": 51,
+   "52": 52,
+   "53": 53,
+   "54": 54,
+   "55": 55,
+   "56": 56,
+   "57": 57,
+   "58": 58,
+   "59": 59,
+   "60": 60,
+   "61": 61,
+   "62": 62,
+   "63": 63,
+   "64": 64,
+   "65": 65,
+   "66": 66,
+   "67": 67,
+   "68": 68,
+   "69": 69,
+   "70": 70,
+   "71": 71,
+   "72": 72,
+   "73": 73,
+   "74": 74,
+   "75": 75,
+   "76": 76,
+   "77": 77,
+   "78": 78,
+   "79": 79,
+   "80": 80,
+   "81": 81,
+   "82": 82,
+   "83": 83,
+   "84": 84,
+   "85": 85,
+   "86": 86,
+   "87": 87,
+   "88": 88,
+   "89": 89,
+   "90": 90,
+   "91": 91,
+   "92": 92,
+   "93": 93,
+   "94": 94,
+   "95": 95,
+   "96": 96,
+   "97": 97,
+   "98": 98,
+   "99": 99,
+   "100": 100,
+   "101": 101,
+   "102": 102,
+   "103": 103,
+   "104": 104,
+   "105": 105,
+   "106": 106,
+   "107": 107,
+   "108": 108,
+   "109": 109,
+   "110": 110,
+   "111": 111,
+   "112": 112,
+   "113": 113,
+   "114": 114,
+   "115": 115,
+   "116": 116,
+   "117": 117,
+   "118": 118,
+   "119": 119,
+   "120": 120,
+   "121": 121,
+   "122": 122,
+   "123": 123,
+   "124": 124,
+   "125": 125,
+   "126": 126,
+   "127": 127,
+   "128": 128,
+   "129": null,
+   "130": 389,
+   "131": 390,
+   "132": null,
+   "133": null,
+   "134": 391,
+   "135": 129,
+   "136": 130,
+   "137": 447,
+   "138": 439,
+   "139": 440,
+   "140": 441,
+   "141": 399,
+   "142": 400,
+   "143": 401,
+   "144": 402,
+   "145": 403,
+   "146": 404,
+   "147": null,
+   "148": 131,
+   "149": 132,
+   "150": null,
+   "151": 408,
+   "152": 419,
+   "153": 420,
+   "154": 415,
+   "155": 133,
+   "156": 134,
+   "157": 386,
+   "158": null,
+   "159": null,
+   "160": 387,
+   "161": null,
+   "162": null,
+   "163": null,
+   "164": null,
+   "165": 388,
+   "166": null,
+   "167": null,
+   "168": null,
+   "169": 135,
+   "170": 136,
+   "171": 137,
+   "172": 138,
+   "173": null,
+   "174": null,
+   "175": null,
+   "176": null,
+   "177": null,
+   "178": null,
+   "179": null,
+   "180": null,
+   "181": null,
+   "182": null,
+   "183": null,
+   "184": null,
+   "185": null,
+   "186": null,
+   "187": null,
+   "188": null,
+   "189": null,
+   "190": null,
+   "191": null,
+   "192": null,
+   "193": null,
+   "194": null,
+   "195": null,
+   "196": null,
+   "197": null,
+   "198": null,
+   "199": null,
+   "200": null,
+   "201": null,
+   "202": 190,
+   "203": null,
+   "204": null,
+   "205": null,
+   "206": null,
+   "207": null,
+   "208": null,
+   "209": null,
+   "210": 392,
+   "211": 393,
+   "212": 394,
+   "213": 395,
+   "214": null,
+   "215": null,
+   "216": 396,
+   "217": null,
+   "218": 397,
+   "219": 398,
+   "220": 139,
+   "221": 442,
+   "222": 443,
+   "223": 444,
+   "224": 448,
+   "225": null,
+   "226": 445,
+   "227": 446,
+   "228": null,
+   "229": null,
+   "230": 405,
+   "231": 406,
+   "232": 407,
+   "233": 409,
+   "234": null,
+   "235": null,
+   "236": 410,
+   "237": 411,
+   "238": 412,
+   "239": null,
+   "240": 413,
+   "241": 414,
+   "242": 421,
+   "243": 422,
+   "244": 416,
+   "245": 423,
+   "246": 417,
+   "247": 418,
+   "248": 424,
+   "249": 425,
+   "250": 426,
+   "251": 140,
+   "252": 141,
+   "253": 142,
+   "254": 143,
+   "255": 144,
+   "256": 145
+  },
+  "legacyV21Matched": 197
  },
  "taxonomy": {
   "areas": [
    {
     "code": "D1",
     "name": "대근육 이동·자세·균형",
-    "count": 12,
-    "subs": [
-     "D1a",
-     "D1b"
+    "count": 60,
+    "mids": [
+     "D1-1",
+     "D1-2",
+     "D1-3"
     ],
-    "t3Total": 44
+    "midCount": 3,
+    "subCount": 9,
+    "t3": 54
    },
    {
     "code": "D2",
     "name": "소근육 조작·시각운동 협응",
-    "count": 12,
-    "subs": [
-     "D2a",
-     "D2b"
+    "count": 60,
+    "mids": [
+     "D2-1",
+     "D2-2",
+     "D2-3"
     ],
-    "t3Total": 47
+    "midCount": 3,
+    "subCount": 9,
+    "t3": 60
    },
    {
     "code": "D3",
     "name": "양측·전신 협응",
-    "count": 12,
-    "subs": [
-     "D3a",
-     "D3b"
+    "count": 60,
+    "mids": [
+     "D3-1",
+     "D3-2",
+     "D3-3"
     ],
-    "t3Total": 36
+    "midCount": 3,
+    "subCount": 9,
+    "t3": 55
    },
    {
     "code": "D4",
     "name": "감각지각·인지·실행",
-    "count": 12,
-    "subs": [
-     "D4a",
-     "D4b"
+    "count": 60,
+    "mids": [
+     "D4-1",
+     "D4-2",
+     "D4-3"
     ],
-    "t3Total": 109
+    "midCount": 3,
+    "subCount": 9,
+    "t3": 53
    },
    {
     "code": "D5",
     "name": "사회·의사소통·정서",
     "count": 131,
-    "subs": [
-     "D5-COM-1",
-     "D5-COM-2",
-     "D5-COM-3",
-     "D5-COM-4",
-     "D5-SOC-R1",
-     "D5-SOC-R2",
-     "D5-SOC-R3",
-     "D5-SOC-R4",
-     "D5-SOC-F",
-     "D5-EMO-1",
-     "D5-EMO-2",
-     "D5-EMO-3",
-     "D5-EMO-4"
+    "mids": [
+     "D5-COM",
+     "D5-SOC",
+     "D5-EMO"
     ],
-    "t3Total": 304
+    "midCount": 3,
+    "subCount": 13,
+    "t3": 103
    },
    {
     "code": "D6",
     "name": "자조·일상기능",
     "count": 77,
-    "subs": [
+    "mids": [
      "D6-1",
      "D6-2",
-     "D6-3",
-     "D6-4",
-     "D6-5"
+     "D6-3"
     ],
-    "t3Total": 104
+    "midCount": 3,
+    "subCount": 7,
+    "t3": 75
+   }
+  ],
+  "mids": [
+   {
+    "code": "D1-1",
+    "area": "D1",
+    "name": "자세·균형",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 18,
+    "exc": 0,
+    "subs": [
+     "D1-1-1",
+     "D1-1-2",
+     "D1-1-3"
+    ]
+   },
+   {
+    "code": "D1-2",
+    "area": "D1",
+    "name": "이동",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 18,
+    "exc": 0,
+    "subs": [
+     "D1-2-1",
+     "D1-2-2",
+     "D1-2-3"
+    ]
+   },
+   {
+    "code": "D1-3",
+    "area": "D1",
+    "name": "도약·공 다루기",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 18,
+    "exc": 0,
+    "subs": [
+     "D1-3-1",
+     "D1-3-2",
+     "D1-3-3"
+    ]
+   },
+   {
+    "code": "D2-1",
+    "area": "D2",
+    "name": "손 조작·기민성",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 20,
+    "exc": 0,
+    "subs": [
+     "D2-1-1",
+     "D2-1-2",
+     "D2-1-3"
+    ]
+   },
+   {
+    "code": "D2-2",
+    "area": "D2",
+    "name": "시각운동",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 20,
+    "exc": 1,
+    "subs": [
+     "D2-2-1",
+     "D2-2-2",
+     "D2-2-3"
+    ]
+   },
+   {
+    "code": "D2-3",
+    "area": "D2",
+    "name": "도구·구성 조작",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 20,
+    "exc": 0,
+    "subs": [
+     "D2-3-1",
+     "D2-3-2",
+     "D2-3-3"
+    ]
+   },
+   {
+    "code": "D3-1",
+    "area": "D3",
+    "name": "양측 협응(상지·하지·정중선 교차)",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 19,
+    "exc": 6,
+    "subs": [
+     "D3-1-1",
+     "D3-1-2",
+     "D3-1-3"
+    ]
+   },
+   {
+    "code": "D3-2",
+    "area": "D3",
+    "name": "전신·리듬 협응",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 20,
+    "exc": 5,
+    "subs": [
+     "D3-2-1",
+     "D3-2-2",
+     "D3-2-3"
+    ]
+   },
+   {
+    "code": "D3-3",
+    "area": "D3",
+    "name": "체력·동작 조절",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 16,
+    "exc": 0,
+    "subs": [
+     "D3-3-1",
+     "D3-3-2",
+     "D3-3-3"
+    ]
+   },
+   {
+    "code": "D4-1",
+    "area": "D4",
+    "name": "감각지각",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 16,
+    "exc": 0,
+    "subs": [
+     "D4-1-1",
+     "D4-1-2",
+     "D4-1-3"
+    ]
+   },
+   {
+    "code": "D4-2",
+    "area": "D4",
+    "name": "신체도식·공간지각",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 17,
+    "exc": 0,
+    "subs": [
+     "D4-2-1",
+     "D4-2-2",
+     "D4-2-3"
+    ]
+   },
+   {
+    "code": "D4-3",
+    "area": "D4",
+    "name": "인지·실행",
+    "count": 20,
+    "target": 20,
+    "met": true,
+    "t3": 20,
+    "exc": 0,
+    "subs": [
+     "D4-3-1",
+     "D4-3-2",
+     "D4-3-3"
+    ]
+   },
+   {
+    "code": "D5-COM",
+    "area": "D5",
+    "name": "의사소통",
+    "count": 40,
+    "target": 40,
+    "met": true,
+    "t3": 29,
+    "exc": 3,
+    "subs": [
+     "D5-COM-1",
+     "D5-COM-2",
+     "D5-COM-3",
+     "D5-COM-4"
+    ]
+   },
+   {
+    "code": "D5-SOC",
+    "area": "D5",
+    "name": "사회성",
+    "count": 50,
+    "target": 50,
+    "met": true,
+    "t3": 36,
+    "exc": 0,
+    "subs": [
+     "D5-SOC-R1",
+     "D5-SOC-R2",
+     "D5-SOC-R3",
+     "D5-SOC-F",
+     "D5-SOC-R4"
+    ]
+   },
+   {
+    "code": "D5-EMO",
+    "area": "D5",
+    "name": "정서",
+    "count": 41,
+    "target": 41,
+    "met": true,
+    "t3": 38,
+    "exc": 0,
+    "subs": [
+     "D5-EMO-1",
+     "D5-EMO-2",
+     "D5-EMO-3",
+     "D5-EMO-4"
+    ]
+   },
+   {
+    "code": "D6-1",
+    "area": "D6",
+    "name": "식사·위생",
+    "count": 41,
+    "target": 41,
+    "met": true,
+    "t3": 40,
+    "exc": 26,
+    "subs": [
+     "D6-1-1",
+     "D6-1-2",
+     "D6-1-3"
+    ]
+   },
+   {
+    "code": "D6-2",
+    "area": "D6",
+    "name": "옷입기·자기관리",
+    "count": 15,
+    "target": 15,
+    "met": true,
+    "t3": 15,
+    "exc": 10,
+    "subs": [
+     "D6-2-1",
+     "D6-2-2"
+    ]
+   },
+   {
+    "code": "D6-3",
+    "area": "D6",
+    "name": "안전·이동",
+    "count": 21,
+    "target": 21,
+    "met": true,
+    "t3": 20,
+    "exc": 12,
+    "subs": [
+     "D6-3-1",
+     "D6-3-2"
+    ]
    }
   ],
   "subitems": [
    {
-    "code": "D1a",
+    "code": "D1-1-1",
     "area": "D1",
-    "group": "",
-    "name": "자세·균형(정적/동적)",
-    "primary": 6,
-    "assist": 15,
-    "total": 21,
+    "mid": "D1-1",
+    "midName": "자세·균형",
+    "name": "정적 균형",
+    "primary": 5,
+    "assist": 4,
+    "total": 9,
     "t3Primary": 5,
-    "t3Total": 16,
-    "t3Adaptable": 20,
-    "ok16": true
+    "t3Total": 9,
+    "t3Adaptable": 9,
+    "ok16": false
    },
    {
-    "code": "D1b",
+    "code": "D1-1-2",
     "area": "D1",
-    "group": "",
-    "name": "이동·점프·기기·공 다루기",
-    "primary": 6,
+    "mid": "D1-1",
+    "midName": "자세·균형",
+    "name": "동적 균형",
+    "primary": 11,
     "assist": 36,
-    "total": 42,
-    "t3Primary": 3,
-    "t3Total": 28,
-    "t3Adaptable": 42,
+    "total": 47,
+    "t3Primary": 9,
+    "t3Total": 39,
+    "t3Adaptable": 46,
     "ok16": true
    },
    {
-    "code": "D2a",
-    "area": "D2",
-    "group": "",
-    "name": "손 조작·기민성",
-    "primary": 6,
-    "assist": 21,
-    "total": 27,
-    "t3Primary": 5,
-    "t3Total": 26,
-    "t3Adaptable": 27,
-    "ok16": true
-   },
-   {
-    "code": "D2b",
-    "area": "D2",
-    "group": "",
-    "name": "시각운동(그리기·쓰기·도구 사용)",
-    "primary": 6,
-    "assist": 18,
-    "total": 24,
-    "t3Primary": 6,
+    "code": "D1-1-3",
+    "area": "D1",
+    "mid": "D1-1",
+    "midName": "자세·균형",
+    "name": "자세 유지·조절",
+    "primary": 4,
+    "assist": 17,
+    "total": 21,
+    "t3Primary": 4,
     "t3Total": 21,
-    "t3Adaptable": 24,
+    "t3Adaptable": 21,
     "ok16": true
    },
    {
-    "code": "D3a",
-    "area": "D3",
-    "group": "",
-    "name": "양측·상지 협응",
-    "primary": 6,
-    "assist": 19,
-    "total": 25,
-    "t3Primary": 4,
-    "t3Total": 17,
-    "t3Adaptable": 25,
-    "ok16": true
-   },
-   {
-    "code": "D3b",
-    "area": "D3",
-    "group": "",
-    "name": "전신 협응·속도·민첩성·근력",
-    "primary": 6,
-    "assist": 24,
-    "total": 30,
-    "t3Primary": 4,
-    "t3Total": 19,
-    "t3Adaptable": 30,
-    "ok16": true
-   },
-   {
-    "code": "D4a",
-    "area": "D4",
-    "group": "",
-    "name": "감각지각·신체도식·공간",
-    "primary": 6,
-    "assist": 47,
-    "total": 53,
-    "t3Primary": 3,
-    "t3Total": 41,
+    "code": "D1-2-1",
+    "area": "D1",
+    "mid": "D1-2",
+    "midName": "이동",
+    "name": "걷기·달리기",
+    "primary": 7,
+    "assist": 44,
+    "total": 51,
+    "t3Primary": 7,
+    "t3Total": 44,
     "t3Adaptable": 51,
     "ok16": true
    },
    {
-    "code": "D4b",
-    "area": "D4",
-    "group": "",
-    "name": "인지·언어 이해·계획·문제해결",
+    "code": "D1-2-2",
+    "area": "D1",
+    "mid": "D1-2",
+    "midName": "이동",
+    "name": "기기·오르기",
+    "primary": 7,
+    "assist": 9,
+    "total": 16,
+    "t3Primary": 5,
+    "t3Total": 11,
+    "t3Adaptable": 16,
+    "ok16": false
+   },
+   {
+    "code": "D1-2-3",
+    "area": "D1",
+    "mid": "D1-2",
+    "midName": "이동",
+    "name": "방향 전환·회피",
     "primary": 6,
-    "assist": 70,
-    "total": 76,
-    "t3Primary": 4,
-    "t3Total": 68,
-    "t3Adaptable": 76,
-    "ok16": true
-   },
-   {
-    "code": "D5-COM-1",
-    "area": "D5",
-    "group": "의사소통",
-    "name": "수용",
-    "primary": 6,
-    "assist": 15,
-    "total": 21,
-    "t3Primary": 3,
-    "t3Total": 16,
-    "t3Adaptable": 19,
-    "ok16": true
-   },
-   {
-    "code": "D5-COM-2",
-    "area": "D5",
-    "group": "의사소통",
-    "name": "의사(표현)",
-    "primary": 6,
-    "assist": 29,
-    "total": 35,
-    "t3Primary": 4,
-    "t3Total": 32,
-    "t3Adaptable": 35,
-    "ok16": true
-   },
-   {
-    "code": "D5-COM-3",
-    "area": "D5",
-    "group": "의사소통",
-    "name": "의도",
-    "primary": 12,
-    "assist": 11,
-    "total": 23,
-    "t3Primary": 11,
-    "t3Total": 21,
-    "t3Adaptable": 23,
-    "ok16": true
-   },
-   {
-    "code": "D5-COM-4",
-    "area": "D5",
-    "group": "의사소통",
-    "name": "거절",
-    "primary": 16,
-    "assist": 6,
-    "total": 22,
-    "t3Primary": 11,
-    "t3Total": 17,
-    "t3Adaptable": 22,
-    "ok16": true
-   },
-   {
-    "code": "D5-SOC-R1",
-    "area": "D5",
-    "group": "사회성(규칙 준수)",
-    "name": "규칙 정하기",
-    "primary": 14,
-    "assist": 4,
+    "assist": 12,
     "total": 18,
-    "t3Primary": 13,
+    "t3Primary": 6,
     "t3Total": 17,
     "t3Adaptable": 18,
     "ok16": true
    },
    {
-    "code": "D5-SOC-R2",
-    "area": "D5",
-    "group": "사회성(규칙 준수)",
-    "name": "규칙 이해",
+    "code": "D1-3-1",
+    "area": "D1",
+    "mid": "D1-3",
+    "midName": "도약·공 다루기",
+    "name": "점프·착지",
     "primary": 6,
-    "assist": 30,
-    "total": 36,
+    "assist": 11,
+    "total": 17,
+    "t3Primary": 6,
+    "t3Total": 16,
+    "t3Adaptable": 17,
+    "ok16": true
+   },
+   {
+    "code": "D1-3-2",
+    "area": "D1",
+    "mid": "D1-3",
+    "midName": "도약·공 다루기",
+    "name": "던지기·받기",
+    "primary": 7,
+    "assist": 15,
+    "total": 22,
     "t3Primary": 5,
-    "t3Total": 35,
-    "t3Adaptable": 36,
+    "t3Total": 20,
+    "t3Adaptable": 22,
     "ok16": true
    },
    {
-    "code": "D5-SOC-R3",
-    "area": "D5",
-    "group": "사회성(규칙 준수)",
-    "name": "규칙 수정하기",
-    "primary": 18,
-    "assist": 1,
-    "total": 19,
-    "t3Primary": 16,
-    "t3Total": 17,
-    "t3Adaptable": 19,
-    "ok16": true
+    "code": "D1-3-3",
+    "area": "D1",
+    "mid": "D1-3",
+    "midName": "도약·공 다루기",
+    "name": "차기·굴리기",
+    "primary": 7,
+    "assist": 4,
+    "total": 11,
+    "t3Primary": 7,
+    "t3Total": 11,
+    "t3Adaptable": 11,
+    "ok16": false
    },
    {
-    "code": "D5-SOC-R4",
-    "area": "D5",
-    "group": "사회성(규칙 준수)",
-    "name": "규칙 준수하기",
-    "primary": 6,
-    "assist": 37,
-    "total": 43,
-    "t3Primary": 2,
-    "t3Total": 33,
-    "t3Adaptable": 43,
-    "ok16": true
-   },
-   {
-    "code": "D5-SOC-F",
-    "area": "D5",
-    "group": "사회성",
-    "name": "관계형성 및 발전",
-    "primary": 6,
-    "assist": 37,
-    "total": 43,
+    "code": "D2-1-1",
+    "area": "D2",
+    "mid": "D2-1",
+    "midName": "손 조작·기민성",
+    "name": "잡기·놓기",
+    "primary": 1,
+    "assist": 7,
+    "total": 8,
     "t3Primary": 1,
-    "t3Total": 28,
+    "t3Total": 7,
+    "t3Adaptable": 8,
+    "ok16": false
+   },
+   {
+    "code": "D2-1-2",
+    "area": "D2",
+    "mid": "D2-1",
+    "midName": "손 조작·기민성",
+    "name": "양손·손가락 분리",
+    "primary": 11,
+    "assist": 49,
+    "total": 60,
+    "t3Primary": 11,
+    "t3Total": 60,
+    "t3Adaptable": 60,
+    "ok16": true
+   },
+   {
+    "code": "D2-1-3",
+    "area": "D2",
+    "mid": "D2-1",
+    "midName": "손 조작·기민성",
+    "name": "조작 속도·정교성",
+    "primary": 8,
+    "assist": 6,
+    "total": 14,
+    "t3Primary": 8,
+    "t3Total": 14,
+    "t3Adaptable": 14,
+    "ok16": false
+   },
+   {
+    "code": "D2-2-1",
+    "area": "D2",
+    "mid": "D2-2",
+    "midName": "시각운동",
+    "name": "눈-손 협응",
+    "primary": 13,
+    "assist": 29,
+    "total": 42,
+    "t3Primary": 13,
+    "t3Total": 40,
     "t3Adaptable": 42,
     "ok16": true
    },
    {
+    "code": "D2-2-2",
+    "area": "D2",
+    "mid": "D2-2",
+    "midName": "시각운동",
+    "name": "따라 그리기·선 긋기",
+    "primary": 5,
+    "assist": 3,
+    "total": 8,
+    "t3Primary": 5,
+    "t3Total": 8,
+    "t3Adaptable": 8,
+    "ok16": false
+   },
+   {
+    "code": "D2-2-3",
+    "area": "D2",
+    "mid": "D2-2",
+    "midName": "시각운동",
+    "name": "베끼기·쓰기 기초",
+    "primary": 2,
+    "assist": 0,
+    "total": 2,
+    "t3Primary": 2,
+    "t3Total": 2,
+    "t3Adaptable": 2,
+    "ok16": false
+   },
+   {
+    "code": "D2-3-1",
+    "area": "D2",
+    "mid": "D2-3",
+    "midName": "도구·구성 조작",
+    "name": "가위·집게·도구 사용",
+    "primary": 10,
+    "assist": 18,
+    "total": 28,
+    "t3Primary": 10,
+    "t3Total": 28,
+    "t3Adaptable": 28,
+    "ok16": true
+   },
+   {
+    "code": "D2-3-2",
+    "area": "D2",
+    "mid": "D2-3",
+    "midName": "도구·구성 조작",
+    "name": "끼우기·묶기",
+    "primary": 1,
+    "assist": 0,
+    "total": 1,
+    "t3Primary": 1,
+    "t3Total": 1,
+    "t3Adaptable": 1,
+    "ok16": false
+   },
+   {
+    "code": "D2-3-3",
+    "area": "D2",
+    "mid": "D2-3",
+    "midName": "도구·구성 조작",
+    "name": "블록·소도구 구성",
+    "primary": 9,
+    "assist": 9,
+    "total": 18,
+    "t3Primary": 9,
+    "t3Total": 18,
+    "t3Adaptable": 18,
+    "ok16": true
+   },
+   {
+    "code": "D3-1-1",
+    "area": "D3",
+    "mid": "D3-1",
+    "midName": "양측 협응(상지·하지·정중선 교차)",
+    "name": "상지 양측",
+    "primary": 12,
+    "assist": 34,
+    "total": 46,
+    "t3Primary": 11,
+    "t3Total": 39,
+    "t3Adaptable": 46,
+    "ok16": true
+   },
+   {
+    "code": "D3-1-2",
+    "area": "D3",
+    "mid": "D3-1",
+    "midName": "양측 협응(상지·하지·정중선 교차)",
+    "name": "하지 양측",
+    "primary": 4,
+    "assist": 1,
+    "total": 5,
+    "t3Primary": 4,
+    "t3Total": 5,
+    "t3Adaptable": 5,
+    "ok16": false
+   },
+   {
+    "code": "D3-1-3",
+    "area": "D3",
+    "mid": "D3-1",
+    "midName": "양측 협응(상지·하지·정중선 교차)",
+    "name": "정중선 교차",
+    "primary": 4,
+    "assist": 1,
+    "total": 5,
+    "t3Primary": 4,
+    "t3Total": 5,
+    "t3Adaptable": 5,
+    "ok16": false
+   },
+   {
+    "code": "D3-2-1",
+    "area": "D3",
+    "mid": "D3-2",
+    "midName": "전신·리듬 협응",
+    "name": "상하지 통합",
+    "primary": 9,
+    "assist": 30,
+    "total": 39,
+    "t3Primary": 9,
+    "t3Total": 32,
+    "t3Adaptable": 39,
+    "ok16": true
+   },
+   {
+    "code": "D3-2-2",
+    "area": "D3",
+    "mid": "D3-2",
+    "midName": "전신·리듬 협응",
+    "name": "리듬·박자 동조",
+    "primary": 6,
+    "assist": 6,
+    "total": 12,
+    "t3Primary": 6,
+    "t3Total": 12,
+    "t3Adaptable": 12,
+    "ok16": false
+   },
+   {
+    "code": "D3-2-3",
+    "area": "D3",
+    "mid": "D3-2",
+    "midName": "전신·리듬 협응",
+    "name": "동작 전환·흐름",
+    "primary": 5,
+    "assist": 2,
+    "total": 7,
+    "t3Primary": 5,
+    "t3Total": 7,
+    "t3Adaptable": 7,
+    "ok16": false
+   },
+   {
+    "code": "D3-3-1",
+    "area": "D3",
+    "mid": "D3-3",
+    "midName": "체력·동작 조절",
+    "name": "속도·민첩성",
+    "primary": 6,
+    "assist": 10,
+    "total": 16,
+    "t3Primary": 3,
+    "t3Total": 13,
+    "t3Adaptable": 16,
+    "ok16": false
+   },
+   {
+    "code": "D3-3-2",
+    "area": "D3",
+    "mid": "D3-3",
+    "midName": "체력·동작 조절",
+    "name": "근력·힘 조절",
+    "primary": 11,
+    "assist": 11,
+    "total": 22,
+    "t3Primary": 11,
+    "t3Total": 21,
+    "t3Adaptable": 22,
+    "ok16": true
+   },
+   {
+    "code": "D3-3-3",
+    "area": "D3",
+    "mid": "D3-3",
+    "midName": "체력·동작 조절",
+    "name": "지구력·지속성",
+    "primary": 3,
+    "assist": 0,
+    "total": 3,
+    "t3Primary": 2,
+    "t3Total": 2,
+    "t3Adaptable": 3,
+    "ok16": false
+   },
+   {
+    "code": "D5-COM-1",
+    "area": "D5",
+    "mid": "D5-COM",
+    "midName": "의사소통",
+    "name": "수용",
+    "primary": 8,
+    "assist": 19,
+    "total": 27,
+    "t3Primary": 5,
+    "t3Total": 23,
+    "t3Adaptable": 25,
+    "ok16": true
+   },
+   {
+    "code": "D5-SOC-R1",
+    "area": "D5",
+    "mid": "D5-SOC",
+    "midName": "사회성",
+    "name": "규칙 정하기",
+    "primary": 7,
+    "assist": 5,
+    "total": 12,
+    "t3Primary": 6,
+    "t3Total": 11,
+    "t3Adaptable": 12,
+    "ok16": false
+   },
+   {
     "code": "D5-EMO-1",
     "area": "D5",
-    "group": "정서",
+    "mid": "D5-EMO",
+    "midName": "정서",
     "name": "정서 인식",
-    "primary": 14,
+    "primary": 6,
+    "assist": 9,
+    "total": 15,
+    "t3Primary": 6,
+    "t3Total": 15,
+    "t3Adaptable": 15,
+    "ok16": false
+   },
+   {
+    "code": "D4-1-1",
+    "area": "D4",
+    "mid": "D4-1",
+    "midName": "감각지각",
+    "name": "시각·청각 변별",
+    "primary": 6,
+    "assist": 30,
+    "total": 36,
+    "t3Primary": 6,
+    "t3Total": 34,
+    "t3Adaptable": 36,
+    "ok16": true
+   },
+   {
+    "code": "D4-1-2",
+    "area": "D4",
+    "mid": "D4-1",
+    "midName": "감각지각",
+    "name": "촉각·전정·고유수용",
+    "primary": 10,
+    "assist": 83,
+    "total": 93,
+    "t3Primary": 6,
+    "t3Total": 80,
+    "t3Adaptable": 91,
+    "ok16": true
+   },
+   {
+    "code": "D4-1-3",
+    "area": "D4",
+    "mid": "D4-1",
+    "midName": "감각지각",
+    "name": "감각 통합·조절",
+    "primary": 4,
     "assist": 6,
-    "total": 20,
-    "t3Primary": 14,
-    "t3Total": 20,
-    "t3Adaptable": 20,
+    "total": 10,
+    "t3Primary": 4,
+    "t3Total": 10,
+    "t3Adaptable": 10,
+    "ok16": false
+   },
+   {
+    "code": "D5-COM-2",
+    "area": "D5",
+    "mid": "D5-COM",
+    "midName": "의사소통",
+    "name": "의사(표현)",
+    "primary": 12,
+    "assist": 36,
+    "total": 48,
+    "t3Primary": 10,
+    "t3Total": 45,
+    "t3Adaptable": 48,
+    "ok16": true
+   },
+   {
+    "code": "D5-SOC-R2",
+    "area": "D5",
+    "mid": "D5-SOC",
+    "midName": "사회성",
+    "name": "규칙 이해",
+    "primary": 9,
+    "assist": 34,
+    "total": 43,
+    "t3Primary": 8,
+    "t3Total": 42,
+    "t3Adaptable": 43,
     "ok16": true
    },
    {
     "code": "D5-EMO-2",
     "area": "D5",
-    "group": "정서",
+    "mid": "D5-EMO",
+    "midName": "정서",
     "name": "정서 표현",
-    "primary": 6,
-    "assist": 20,
+    "primary": 9,
+    "assist": 17,
     "total": 26,
-    "t3Primary": 6,
+    "t3Primary": 9,
     "t3Total": 25,
     "t3Adaptable": 26,
     "ok16": true
    },
    {
+    "code": "D4-2-1",
+    "area": "D4",
+    "mid": "D4-2",
+    "midName": "신체도식·공간지각",
+    "name": "신체 인식·좌우",
+    "primary": 8,
+    "assist": 25,
+    "total": 33,
+    "t3Primary": 6,
+    "t3Total": 27,
+    "t3Adaptable": 33,
+    "ok16": true
+   },
+   {
+    "code": "D4-2-2",
+    "area": "D4",
+    "mid": "D4-2",
+    "midName": "신체도식·공간지각",
+    "name": "공간 위치·거리",
+    "primary": 6,
+    "assist": 37,
+    "total": 43,
+    "t3Primary": 5,
+    "t3Total": 40,
+    "t3Adaptable": 43,
+    "ok16": true
+   },
+   {
+    "code": "D4-2-3",
+    "area": "D4",
+    "mid": "D4-2",
+    "midName": "신체도식·공간지각",
+    "name": "경로·방향 지각",
+    "primary": 6,
+    "assist": 15,
+    "total": 21,
+    "t3Primary": 6,
+    "t3Total": 18,
+    "t3Adaptable": 21,
+    "ok16": true
+   },
+   {
     "code": "D5-EMO-3",
     "area": "D5",
-    "group": "정서",
+    "mid": "D5-EMO",
+    "midName": "정서",
     "name": "정서 조절",
+    "primary": 18,
+    "assist": 25,
+    "total": 43,
+    "t3Primary": 17,
+    "t3Total": 41,
+    "t3Adaptable": 43,
+    "ok16": true
+   },
+   {
+    "code": "D5-SOC-R3",
+    "area": "D5",
+    "mid": "D5-SOC",
+    "midName": "사회성",
+    "name": "규칙 수정하기",
     "primary": 6,
-    "assist": 14,
-    "total": 20,
-    "t3Primary": 5,
-    "t3Total": 18,
-    "t3Adaptable": 20,
+    "assist": 1,
+    "total": 7,
+    "t3Primary": 4,
+    "t3Total": 5,
+    "t3Adaptable": 7,
+    "ok16": false
+   },
+   {
+    "code": "D5-COM-3",
+    "area": "D5",
+    "mid": "D5-COM",
+    "midName": "의사소통",
+    "name": "의도",
+    "primary": 8,
+    "assist": 6,
+    "total": 14,
+    "t3Primary": 7,
+    "t3Total": 12,
+    "t3Adaptable": 14,
+    "ok16": false
+   },
+   {
+    "code": "D4-3-1",
+    "area": "D4",
+    "mid": "D4-3",
+    "midName": "인지·실행",
+    "name": "언어·지시 이해",
+    "primary": 4,
+    "assist": 11,
+    "total": 15,
+    "t3Primary": 4,
+    "t3Total": 15,
+    "t3Adaptable": 15,
+    "ok16": false
+   },
+   {
+    "code": "D4-3-2",
+    "area": "D4",
+    "mid": "D4-3",
+    "midName": "인지·실행",
+    "name": "주의·작업기억",
+    "primary": 8,
+    "assist": 29,
+    "total": 37,
+    "t3Primary": 8,
+    "t3Total": 36,
+    "t3Adaptable": 37,
+    "ok16": true
+   },
+   {
+    "code": "D4-3-3",
+    "area": "D4",
+    "mid": "D4-3",
+    "midName": "인지·실행",
+    "name": "계획·순서·문제해결",
+    "primary": 8,
+    "assist": 70,
+    "total": 78,
+    "t3Primary": 8,
+    "t3Total": 70,
+    "t3Adaptable": 78,
+    "ok16": true
+   },
+   {
+    "code": "D5-SOC-F",
+    "area": "D5",
+    "mid": "D5-SOC",
+    "midName": "사회성",
+    "name": "관계형성 및 발전",
+    "primary": 22,
+    "assist": 91,
+    "total": 113,
+    "t3Primary": 16,
+    "t3Total": 97,
+    "t3Adaptable": 112,
     "ok16": true
    },
    {
     "code": "D5-EMO-4",
     "area": "D5",
-    "group": "정서",
+    "mid": "D5-EMO",
+    "midName": "정서",
     "name": "자기개념·자신감",
-    "primary": 15,
-    "assist": 14,
-    "total": 29,
-    "t3Primary": 13,
-    "t3Total": 25,
-    "t3Adaptable": 29,
+    "primary": 8,
+    "assist": 17,
+    "total": 25,
+    "t3Primary": 6,
+    "t3Total": 18,
+    "t3Adaptable": 25,
     "ok16": true
    },
    {
-    "code": "D6-1",
+    "code": "D5-SOC-R4",
+    "area": "D5",
+    "mid": "D5-SOC",
+    "midName": "사회성",
+    "name": "규칙 준수하기",
+    "primary": 6,
+    "assist": 32,
+    "total": 38,
+    "t3Primary": 2,
+    "t3Total": 29,
+    "t3Adaptable": 38,
+    "ok16": true
+   },
+   {
+    "code": "D5-COM-4",
+    "area": "D5",
+    "mid": "D5-COM",
+    "midName": "의사소통",
+    "name": "거절",
+    "primary": 12,
+    "assist": 4,
+    "total": 16,
+    "t3Primary": 7,
+    "t3Total": 11,
+    "t3Adaptable": 16,
+    "ok16": false
+   },
+   {
+    "code": "D6-1-1",
     "area": "D6",
-    "group": "",
+    "mid": "D6-1",
+    "midName": "식사·위생",
     "name": "먹기·마시기",
     "primary": 17,
     "assist": 3,
@@ -417,100 +1392,133 @@
     "ok16": true
    },
    {
-    "code": "D6-2",
+    "code": "D6-1-2",
     "area": "D6",
-    "group": "",
-    "name": "옷 입고 벗기",
-    "primary": 15,
-    "assist": 2,
-    "total": 17,
-    "t3Primary": 15,
-    "t3Total": 17,
-    "t3Adaptable": 17,
-    "ok16": true
-   },
-   {
-    "code": "D6-3",
-    "area": "D6",
-    "group": "",
+    "mid": "D6-1",
+    "midName": "식사·위생",
     "name": "화장실",
-    "primary": 12,
-    "assist": 7,
-    "total": 19,
-    "t3Primary": 12,
-    "t3Total": 19,
-    "t3Adaptable": 19,
-    "ok16": true
+    "primary": 9,
+    "assist": 4,
+    "total": 13,
+    "t3Primary": 9,
+    "t3Total": 13,
+    "t3Adaptable": 13,
+    "ok16": false
    },
    {
-    "code": "D6-4",
+    "code": "D6-1-3",
     "area": "D6",
-    "group": "",
+    "mid": "D6-1",
+    "midName": "식사·위생",
     "name": "손씻기·정리",
-    "primary": 12,
+    "primary": 15,
     "assist": 13,
-    "total": 25,
-    "t3Primary": 11,
-    "t3Total": 24,
-    "t3Adaptable": 25,
+    "total": 28,
+    "t3Primary": 14,
+    "t3Total": 27,
+    "t3Adaptable": 28,
     "ok16": true
    },
    {
-    "code": "D6-5",
+    "code": "D6-2-1",
     "area": "D6",
-    "group": "",
-    "name": "안전·이동",
-    "primary": 21,
-    "assist": 5,
-    "total": 26,
-    "t3Primary": 20,
-    "t3Total": 24,
-    "t3Adaptable": 26,
+    "mid": "D6-2",
+    "midName": "옷입기·자기관리",
+    "name": "옷 입고 벗기",
+    "primary": 11,
+    "assist": 1,
+    "total": 12,
+    "t3Primary": 11,
+    "t3Total": 12,
+    "t3Adaptable": 12,
+    "ok16": false
+   },
+   {
+    "code": "D6-2-2",
+    "area": "D6",
+    "mid": "D6-2",
+    "midName": "옷입기·자기관리",
+    "name": "신발·단추·소지품·개인 준비",
+    "primary": 4,
+    "assist": 3,
+    "total": 7,
+    "t3Primary": 4,
+    "t3Total": 7,
+    "t3Adaptable": 7,
+    "ok16": false
+   },
+   {
+    "code": "D6-3-1",
+    "area": "D6",
+    "mid": "D6-3",
+    "midName": "안전·이동",
+    "name": "실내·도구 안전",
+    "primary": 4,
+    "assist": 0,
+    "total": 4,
+    "t3Primary": 4,
+    "t3Total": 4,
+    "t3Adaptable": 4,
+    "ok16": false
+   },
+   {
+    "code": "D6-3-2",
+    "area": "D6",
+    "mid": "D6-3",
+    "midName": "안전·이동",
+    "name": "교통·보행 안전·위험 대처",
+    "primary": 17,
+    "assist": 2,
+    "total": 19,
+    "t3Primary": 16,
+    "t3Total": 17,
+    "t3Adaptable": 19,
     "ok16": true
    }
   ],
   "expStats": [
    {
     "name": "신체경험",
-    "total": 48,
+    "total": 161,
     "t3": {
-     "적합": 35,
-     "변형 필요": 11,
+     "적합": 144,
+     "변형 필요": 15,
      "타 연령 중심": 2
     }
    },
    {
     "name": "물질경험",
-    "total": 57,
+    "total": 119,
     "t3": {
-     "적합": 47,
+     "적합": 109,
      "변형 필요": 10,
      "타 연령 중심": 0
     }
    },
    {
     "name": "사회경험",
-    "total": 151,
+    "total": 168,
     "t3": {
-     "적합": 131,
-     "변형 필요": 20,
+     "적합": 147,
+     "변형 필요": 21,
      "타 연령 중심": 0
     }
    }
   ],
   "t3Stats": {
-   "적합": 213,
-   "변형 필요": 41,
+   "적합": 400,
+   "변형 필요": 46,
    "타 연령 중심": 2
   },
-  "originStats": {
-   "v1.0": 100,
-   "v2.0": 56,
-   "v2.1": 100
+  "typeStats": {
+   "독일·유럽 심리운동": 306,
+   "한국 심리운동": 79,
+   "누리과정 재설계(예외)": 63
   },
-  "statusStats": {
-   "완료": 2,
-   "대기": 254
+  "gubunStats": {
+   "v3.0 보존": 185,
+   "v3.1 신규": 200,
+   "v3.2 예외재설계": 63
   },
   "expOrder": [
    "신체경험",
@@ -521,202 +1529,433 @@
    "적합",
    "변형 필요",
    "타 연령 중심"
-  ]
+  ],
+  "typeOrder": [
+   "독일·유럽 심리운동",
+   "한국 심리운동",
+   "누리과정 재설계(예외)"
+  ],
+  "gubunOrder": [
+   "v3.0 보존",
+   "v3.1 신규",
+   "v3.2 예외재설계"
+  ],
+  "hierarchyNote": "D1~D6 6개 대영역 → 18개 중분류 → 56개 세부요소 (v3.2 3단계 계층)"
  },
  "supportKeywords": {
   "quick": [
    {
     "kw": "신체 조절",
-    "n": 4
-   },
-   {
-    "kw": "규칙",
-    "n": 56
-   },
-   {
-    "kw": "자기",
-    "n": 52
-   },
-   {
-    "kw": "표현",
-    "n": 48
-   },
-   {
-    "kw": "조절",
-    "n": 47
-   },
-   {
-    "kw": "인식",
-    "n": 41
-   },
-   {
-    "kw": "공간",
-    "n": 39
-   },
-   {
-    "kw": "신체",
-    "n": 37
-   },
-   {
-    "kw": "역할",
     "n": 29
    },
    {
-    "kw": "협력",
-    "n": 24
+    "kw": "조절",
+    "n": 167
    },
    {
-    "kw": "감각",
-    "n": 20
+    "kw": "협응",
+    "n": 85
    },
    {
-    "kw": "촉각",
-    "n": 19
+    "kw": "신체",
+    "n": 77
+   },
+   {
+    "kw": "자기",
+    "n": 65
+   },
+   {
+    "kw": "공간",
+    "n": 62
+   },
+   {
+    "kw": "지각",
+    "n": 61
    },
    {
     "kw": "균형",
-    "n": 18
+    "n": 57
    },
    {
-    "kw": "반응",
-    "n": 17
+    "kw": "규칙",
+    "n": 55
    },
    {
-    "kw": "안전",
-    "n": 17
+    "kw": "표현",
+    "n": 54
    },
    {
-    "kw": "경계",
-    "n": 16
+    "kw": "인식",
+    "n": 46
+   },
+   {
+    "kw": "힘 조절",
+    "n": 43
+   },
+   {
+    "kw": "협력",
+    "n": 42
+   },
+   {
+    "kw": "양손",
+    "n": 41
+   },
+   {
+    "kw": "촉각",
+    "n": 40
+   },
+   {
+    "kw": "관계",
+    "n": 39
+   },
+   {
+    "kw": "집중",
+    "n": 38
    },
    {
     "kw": "이해",
-    "n": 16
+    "n": 37
    },
    {
-    "kw": "언어",
-    "n": 15
+    "kw": "눈-손 협응",
+    "n": 36
    },
    {
-    "kw": "자기조절",
-    "n": 15
+    "kw": "변별",
+    "n": 36
    },
    {
-    "kw": "정서",
-    "n": 15
-   },
-   {
-    "kw": "또래",
-    "n": 14
+    "kw": "형성",
+    "n": 36
    }
   ],
   "all": [
    {
-    "kw": "규칙",
-    "n": 56
-   },
-   {
-    "kw": "자기",
-    "n": 52
-   },
-   {
-    "kw": "표현",
-    "n": 48
-   },
-   {
     "kw": "조절",
-    "n": 47
+    "n": 167
    },
    {
-    "kw": "인식",
-    "n": 41
-   },
-   {
-    "kw": "공간",
-    "n": 39
+    "kw": "협응",
+    "n": 85
    },
    {
     "kw": "신체",
-    "n": 37
+    "n": 77
    },
    {
-    "kw": "역할",
-    "n": 29
+    "kw": "자기",
+    "n": 65
    },
    {
-    "kw": "협력",
-    "n": 24
+    "kw": "공간",
+    "n": 62
    },
    {
-    "kw": "감각",
-    "n": 20
-   },
-   {
-    "kw": "촉각",
-    "n": 19
+    "kw": "지각",
+    "n": 61
    },
    {
     "kw": "균형",
-    "n": 18
+    "n": 57
    },
    {
-    "kw": "반응",
-    "n": 17
+    "kw": "규칙",
+    "n": 55
    },
    {
-    "kw": "안전",
-    "n": 17
+    "kw": "표현",
+    "n": 54
    },
    {
-    "kw": "경계",
-    "n": 16
+    "kw": "인식",
+    "n": 46
    },
    {
-    "kw": "이해",
-    "n": 16
+    "kw": "힘 조절",
+    "n": 43
    },
    {
-    "kw": "언어",
-    "n": 15
+    "kw": "협력",
+    "n": 42
    },
    {
-    "kw": "자기조절",
-    "n": 15
+    "kw": "양손",
+    "n": 41
    },
    {
-    "kw": "정서",
-    "n": 15
+    "kw": "촉각",
+    "n": 40
    },
    {
-    "kw": "또래",
-    "n": 14
-   },
-   {
-    "kw": "신호",
-    "n": 14
-   },
-   {
-    "kw": "자조",
-    "n": 14
-   },
-   {
-    "kw": "기억",
-    "n": 13
-   },
-   {
-    "kw": "소근육",
-    "n": 13
+    "kw": "관계",
+    "n": 39
    },
    {
     "kw": "집중",
-    "n": 13
+    "n": 38
+   },
+   {
+    "kw": "이해",
+    "n": 37
+   },
+   {
+    "kw": "눈-손 협응",
+    "n": 36
    },
    {
     "kw": "변별",
-    "n": 12
+    "n": 36
+   },
+   {
+    "kw": "형성",
+    "n": 36
+   },
+   {
+    "kw": "관계 형성",
+    "n": 34
+   },
+   {
+    "kw": "반응",
+    "n": 31
+   },
+   {
+    "kw": "주의",
+    "n": 30
+   },
+   {
+    "kw": "기억",
+    "n": 29
+   },
+   {
+    "kw": "신체 조절",
+    "n": 29
+   },
+   {
+    "kw": "감각",
+    "n": 27
+   },
+   {
+    "kw": "방향",
+    "n": 27
+   },
+   {
+    "kw": "계획",
+    "n": 26
+   },
+   {
+    "kw": "역할",
+    "n": 26
+   },
+   {
+    "kw": "전환",
+    "n": 26
+   },
+   {
+    "kw": "정서",
+    "n": 26
+   },
+   {
+    "kw": "조작",
+    "n": 26
+   },
+   {
+    "kw": "언어",
+    "n": 25
+   },
+   {
+    "kw": "도구",
+    "n": 24
+   },
+   {
+    "kw": "리듬",
+    "n": 24
+   },
+   {
+    "kw": "양손 협응",
+    "n": 24
+   },
+   {
+    "kw": "시각",
+    "n": 22
+   },
+   {
+    "kw": "자세",
+    "n": 22
+   },
+   {
+    "kw": "동적",
+    "n": 21
+   },
+   {
+    "kw": "동적 균형",
+    "n": 21
+   },
+   {
+    "kw": "사용",
+    "n": 21
+   },
+   {
+    "kw": "자기조절",
+    "n": 21
+   },
+   {
+    "kw": "주의 집중",
+    "n": 21
+   },
+   {
+    "kw": "의사",
+    "n": 20
+   },
+   {
+    "kw": "청각",
+    "n": 20
+   },
+   {
+    "kw": "하지",
+    "n": 20
+   },
+   {
+    "kw": "분리",
+    "n": 19
+   },
+   {
+    "kw": "손가락",
+    "n": 19
+   },
+   {
+    "kw": "손가락 분리",
+    "n": 19
+   },
+   {
+    "kw": "양측",
+    "n": 19
+   },
+   {
+    "kw": "공간 지각",
+    "n": 18
+   },
+   {
+    "kw": "도식",
+    "n": 18
+   },
+   {
+    "kw": "속도",
+    "n": 18
+   },
+   {
+    "kw": "통합",
+    "n": 18
+   },
+   {
+    "kw": "협동",
+    "n": 18
+   },
+   {
+    "kw": "걷기",
+    "n": 17
+   },
+   {
+    "kw": "규칙 이해",
+    "n": 17
+   },
+   {
+    "kw": "도구 사용",
+    "n": 17
+   },
+   {
+    "kw": "방향 전환",
+    "n": 17
+   },
+   {
+    "kw": "상지",
+    "n": 16
+   },
+   {
+    "kw": "상하지",
+    "n": 16
    },
    {
     "kw": "순서",
+    "n": 16
+   },
+   {
+    "kw": "신호",
+    "n": 16
+   },
+   {
+    "kw": "유지",
+    "n": 16
+   },
+   {
+    "kw": "의사 표현",
+    "n": 16
+   },
+   {
+    "kw": "작업",
+    "n": 16
+   },
+   {
+    "kw": "충동",
+    "n": 16
+   },
+   {
+    "kw": "충동 조절",
+    "n": 16
+   },
+   {
+    "kw": "상하지 통합",
+    "n": 15
+   },
+   {
+    "kw": "시각 변별",
+    "n": 15
+   },
+   {
+    "kw": "안전",
+    "n": 15
+   },
+   {
+    "kw": "작업 기억",
+    "n": 15
+   },
+   {
+    "kw": "거리",
+    "n": 14
+   },
+   {
+    "kw": "경계",
+    "n": 14
+   },
+   {
+    "kw": "수용",
+    "n": 14
+   },
+   {
+    "kw": "촉각 지각",
+    "n": 14
+   },
+   {
+    "kw": "신뢰",
+    "n": 13
+   },
+   {
+    "kw": "경로",
+    "n": 12
+   },
+   {
+    "kw": "공간 인식",
+    "n": 12
+   },
+   {
+    "kw": "구성",
+    "n": 12
+   },
+   {
+    "kw": "문제",
+    "n": 12
+   },
+   {
+    "kw": "신체 인식",
     "n": 12
    },
    {
@@ -724,63 +1963,79 @@
     "n": 12
    },
    {
-    "kw": "지각",
+    "kw": "전정",
     "n": 12
    },
    {
-    "kw": "거절",
+    "kw": "탐색",
+    "n": 12
+   },
+   {
+    "kw": "해결",
+    "n": 12
+   },
+   {
+    "kw": "달리기",
     "n": 11
    },
    {
-    "kw": "도식",
+    "kw": "손 조작",
     "n": 11
    },
    {
-    "kw": "상황",
+    "kw": "정리",
     "n": 11
    },
    {
-    "kw": "신뢰",
+    "kw": "정서 표현",
     "n": 11
    },
    {
-    "kw": "감정",
+    "kw": "지시",
+    "n": 11
+   },
+   {
+    "kw": "지시 이해",
+    "n": 11
+   },
+   {
+    "kw": "근육",
     "n": 10
    },
    {
-    "kw": "게임",
+    "kw": "상지 양측",
     "n": 10
    },
    {
-    "kw": "놀이",
+    "kw": "신체 도식",
     "n": 10
    },
    {
-    "kw": "위생",
+    "kw": "자기효능",
     "n": 10
    },
    {
-    "kw": "자신감",
+    "kw": "자세 유지",
     "n": 10
    },
    {
-    "kw": "청각",
+    "kw": "전략",
     "n": 10
    },
    {
-    "kw": "협응",
+    "kw": "청각 변별",
     "n": 10
    },
    {
-    "kw": "게임 규칙",
+    "kw": "결정",
     "n": 9
    },
    {
-    "kw": "공간 인식",
+    "kw": "규칙 준수",
     "n": 9
    },
    {
-    "kw": "교통",
+    "kw": "능력",
     "n": 9
    },
    {
@@ -788,35 +2043,59 @@
     "n": 9
    },
    {
-    "kw": "변경",
+    "kw": "소근육",
     "n": 9
    },
    {
-    "kw": "정리",
+    "kw": "이완",
     "n": 9
    },
    {
-    "kw": "정하기",
+    "kw": "자세 조절",
     "n": 9
    },
    {
-    "kw": "계획",
+    "kw": "점프",
+    "n": 9
+   },
+   {
+    "kw": "정서 인식",
+    "n": 9
+   },
+   {
+    "kw": "준수",
+    "n": 9
+   },
+   {
+    "kw": "촉각 변별",
+    "n": 9
+   },
+   {
+    "kw": "개념",
     "n": 8
    },
    {
-    "kw": "공간 지각",
+    "kw": "경로 지각",
     "n": 8
    },
    {
-    "kw": "리듬",
+    "kw": "근력",
     "n": 8
    },
    {
-    "kw": "수용",
+    "kw": "놀이",
     "n": 8
    },
    {
-    "kw": "식사",
+    "kw": "문제 해결",
+    "n": 8
+   },
+   {
+    "kw": "반응 속도",
+    "n": 8
+   },
+   {
+    "kw": "순간",
     "n": 8
    },
    {
@@ -824,31 +2103,35 @@
     "n": 8
    },
    {
-    "kw": "예절",
+    "kw": "언어 표현",
     "n": 8
    },
    {
-    "kw": "정서 인식",
+    "kw": "자기효능감",
     "n": 8
    },
    {
-    "kw": "주의",
+    "kw": "정교성",
     "n": 8
    },
    {
-    "kw": "차례",
+    "kw": "조절 능력",
     "n": 8
    },
    {
-    "kw": "힘 조절",
+    "kw": "판단",
     "n": 8
    },
    {
-    "kw": "거절 표현",
+    "kw": "거절",
     "n": 7
    },
    {
-    "kw": "관계",
+    "kw": "교통",
+    "n": 7
+   },
+   {
+    "kw": "기기",
     "n": 7
    },
    {
@@ -856,27 +2139,47 @@
     "n": 7
    },
    {
-    "kw": "사용",
+    "kw": "동작",
     "n": 7
    },
    {
-    "kw": "옷차림",
+    "kw": "동조",
     "n": 7
    },
    {
-    "kw": "요청",
+    "kw": "또래",
     "n": 7
    },
    {
-    "kw": "이완",
+    "kw": "비교",
     "n": 7
    },
    {
-    "kw": "자세",
+    "kw": "상상",
     "n": 7
    },
    {
-    "kw": "전략",
+    "kw": "상황",
+    "n": 7
+   },
+   {
+    "kw": "위치",
+    "n": 7
+   },
+   {
+    "kw": "자기결정",
+    "n": 7
+   },
+   {
+    "kw": "자조",
+    "n": 7
+   },
+   {
+    "kw": "전정감각",
+    "n": 7
+   },
+   {
+    "kw": "정서 조절",
     "n": 7
    },
    {
@@ -884,67 +2187,79 @@
     "n": 7
    },
    {
-    "kw": "책임",
+    "kw": "팀 협력",
     "n": 7
    },
    {
-    "kw": "청결",
+    "kw": "회피",
     "n": 7
    },
    {
-    "kw": "촉각 변별",
-    "n": 7
-   },
-   {
-    "kw": "탐색",
-    "n": 7
-   },
-   {
-    "kw": "판단",
-    "n": 7
-   },
-   {
-    "kw": "표정",
-    "n": 7
-   },
-   {
-    "kw": "규칙 변경",
+    "kw": "거리 지각",
     "n": 6
    },
    {
-    "kw": "달리기",
+    "kw": "게임",
     "n": 6
    },
    {
-    "kw": "도구",
+    "kw": "게임 규칙",
     "n": 6
    },
    {
-    "kw": "도움",
+    "kw": "관리",
     "n": 6
    },
    {
-    "kw": "말하기",
+    "kw": "던지기",
     "n": 6
    },
    {
-    "kw": "시각",
+    "kw": "마시기",
     "n": 6
    },
    {
-    "kw": "의도",
+    "kw": "먹기",
     "n": 6
    },
    {
-    "kw": "제안",
+    "kw": "방향 지각",
     "n": 6
    },
    {
-    "kw": "조작",
+    "kw": "벗기",
     "n": 6
    },
    {
-    "kw": "존중",
+    "kw": "상지 협응",
+    "n": 6
+   },
+   {
+    "kw": "순서 기억",
+    "n": 6
+   },
+   {
+    "kw": "신호 반응",
+    "n": 6
+   },
+   {
+    "kw": "옷 입고 벗기",
+    "n": 6
+   },
+   {
+    "kw": "입고",
+    "n": 6
+   },
+   {
+    "kw": "접촉",
+    "n": 6
+   },
+   {
+    "kw": "정적",
+    "n": 6
+   },
+   {
+    "kw": "정적 균형",
     "n": 6
    },
    {
@@ -952,23 +2267,19 @@
     "n": 6
    },
    {
-    "kw": "경험",
+    "kw": "흐름",
+    "n": 6
+   },
+   {
+    "kw": "거절 표현",
     "n": 5
    },
    {
-    "kw": "관리",
+    "kw": "공간 위치",
     "n": 5
    },
    {
-    "kw": "규칙 이해",
-    "n": 5
-   },
-   {
-    "kw": "규칙 정하기",
-    "n": 5
-   },
-   {
-    "kw": "도움 요청",
+    "kw": "교차",
     "n": 5
    },
    {
@@ -976,7 +2287,11 @@
     "n": 5
    },
    {
-    "kw": "먹기",
+    "kw": "동작 전환",
+    "n": 5
+   },
+   {
+    "kw": "리듬 동조",
     "n": 5
    },
    {
@@ -984,39 +2299,59 @@
     "n": 5
    },
    {
-    "kw": "방향",
+    "kw": "받기",
     "n": 5
    },
    {
-    "kw": "신체 표현",
+    "kw": "소도구",
     "n": 5
    },
    {
-    "kw": "약속",
+    "kw": "소도구 구성",
     "n": 5
    },
    {
-    "kw": "언어 표현",
+    "kw": "소통",
     "n": 5
    },
    {
-    "kw": "역할극",
+    "kw": "수 개념",
     "n": 5
    },
    {
-    "kw": "전정감각",
+    "kw": "순간 반응",
     "n": 5
    },
    {
-    "kw": "전환",
+    "kw": "씻기",
     "n": 5
    },
    {
-    "kw": "접촉",
+    "kw": "양측 협응",
     "n": 5
    },
    {
-    "kw": "정서 표현",
+    "kw": "예절",
+    "n": 5
+   },
+   {
+    "kw": "요청",
+    "n": 5
+   },
+   {
+    "kw": "전정 지각",
+    "n": 5
+   },
+   {
+    "kw": "조작 정교성",
+    "n": 5
+   },
+   {
+    "kw": "조준",
+    "n": 5
+   },
+   {
+    "kw": "차례",
     "n": 5
    },
    {
@@ -1024,14 +2359,22 @@
     "n": 5
    },
    {
-    "kw": "신체 조절",
-    "n": 4
+    "kw": "크기",
+    "n": 5
+   },
+   {
+    "kw": "호흡",
+    "n": 5
+   },
+   {
+    "kw": "호흡 조절",
+    "n": 5
    }
   ],
   "pinned": [
    "신체 조절"
   ],
-  "rule": "실제 256행 '핵심 지원요소' 열의 구절·단어에서 추출 · 빈도 = 해당 키워드를 포함한 활동 수(부분 문자열 일치)"
+  "rule": "실제 448행 '핵심 지원요소' 열의 구절·단어에서 추출 · 빈도 = 해당 키워드를 포함한 활동 수(부분 문자열 일치)"
  },
  "qLenses": [
   {
@@ -1078,23 +2421,23 @@
  "flow": [
   {
    "title": "① 검사",
-   "text": "T3(만 4세~6세 11개월, `B3-48·60·72` 밴드)에서 지원 수준이 높거나 이정표 미도달인 `D1~D6` 하위 항목 확인. 양적 점수는 '어느 하위항목 장면을 더 볼지' 정하는 참조선으로만 사용."
+   "text": "T3(만 4세~6세 11개월, `B3-48·60·72` 밴드)에서 지원 수준이 높거나 이정표 미도달인 `D1~D6` 하위 항목을 확인합니다. 양적 점수는 '어느 세부요소 장면을 더 볼지' 정하는 참조선으로만 사용합니다."
   },
   {
    "title": "② 16회기 활동 선정",
-   "text": "각 행의 `주 하위항목`·`보조 하위항목`·`T3(4~7세) 적합도` 열로 거른다. `T3 적합` = 16회기 핵심 후보(v2.1 기준 **213개**), `변형 필요` = 난이도·규칙을 낮춰 보조 후보(41개), `타 연령 중심` = 제외(2개). 항목별 후보 수는 §2 표와 엑셀 `00_요약` J·K열에서 확인."
+   "text": "각 행의 `주 세부요소`·`보조 세부요소`·`T3(4~7세) 적합도` 열로 거릅니다. `T3 적합` = 16회기 핵심 후보(v3.2 기준 **400개**), `변형 필요` = 난이도·규칙을 낮춰 보조 후보(46개), `타 연령 중심` = 제외(2개). 세부요소별 후보 수는 이 웹 북 홈의 18개 중분류·56개 세부요소 표에서 확인합니다."
   },
   {
    "title": "③ 병렬 이중 트랙 관찰(`Q1~Q8` + `SL`)",
-   "text": "회기마다 `OBS-*`·`SUP-01~06`·지원 수준 `SL 0~4` 평정 + `Q1~Q8` 질적 관찰 렌즈 기록. `SL`은 관찰 기록이며, 회기·기간 합산 수치(M-SL·ΔSL)는 트랙 2 요약으로만 병기."
+   "text": "회기마다 `OBS-*`·`SUP-01~06`·지원 수준 `SL 0~4` 평정 + `Q1~Q8` 질적 관찰 렌즈를 기록합니다. `SL`은 관찰 기록이며, 회기·기간 합산 수치(M-SL·ΔSL)는 트랙 2 요약으로만 병기합니다."
   },
   {
    "title": "④ 재검사 간격",
-   "text": "주 1회 × 16회기(약 16주)면 K-DST·MOT 4-6·KTK·BOT-2·M-ABC-2 최소 간격을 모두 충족. 주 2회(약 8주)면 BOT-2·M-ABC-2·Denver II 조기 재검사가 되므로 8주 시점엔 질적 관찰만으로 중간 리뷰(ΔSL), 양적 T1은 12주 이후에 한다."
+   "text": "주 1회 × 16회기(약 16주)면 K-DST·MOT 4-6·KTK·BOT-2·M-ABC-2 최소 간격을 모두 충족합니다. 주 2회(약 8주)면 BOT-2·M-ABC-2·Denver II 조기 재검사가 되므로 8주 시점엔 질적 관찰만으로 중간 리뷰(ΔSL), 양적 T1은 12주 이후에 합니다."
   },
   {
    "title": "⑤ 포트폴리오",
-   "text": "트랙 1(16회기 질적 과정: 활동명·`OBS`·`SUP`·`SL`·`Q1~Q8`)과 트랙 2(T0·T1 양적 수치)를 **서로 설명·판정 근거로 연결하지 않고** 나란히 병치한다."
+   "text": "트랙 1(16회기 질적 과정: 활동명·`OBS`·`SUP`·`SL`·`Q1~Q8`)과 트랙 2(T0·T1 양적 수치)를 **서로 설명·판정 근거로 연결하지 않고** 나란히 병치합니다."
   }
  ],
  "retest": {
@@ -1134,484 +2477,951 @@
  },
  "sources": [
   {
-   "key": "W",
-   "cite": "Wirszing, D. (2016). Psychomotorischer Sportunterricht Teil 1: Spiele ohne Gewinner! (Veranstaltungs-Nr. 1610A2601, Fortbildung 08.11.2016). Hamburg: Landesinstitut für Lehrerbildung und Schulentwicklung (LI Hamburg).",
-   "kind": "연수·교재 PDF (5쪽)",
-   "seen": 35,
-   "usedV10": 25,
-   "usedV20": 2,
-   "usedV21": 0,
-   "t3": 7,
-   "url": "https://grundschule-ballerstaedtweg.hamburg.de/wp-content/uploads/sites/733/2021/02/8-Spiele-ohne-Gewinner-D.-Wirszing-2016.pdf",
+   "key": "C",
+   "short": "Firmin & Messmer (1997)",
+   "cite": "Firmin, F., & Messmer, R. (1997). Lehrmittel Sporterziehung, Band 2: Vorschule – Broschüre 5 «Spielen». Bern: Eidgenössische Sportkommission / Verlag SVSS.",
+   "kind": "스위스 연방 체육 교재 PDF (31쪽)",
+   "url": "https://www.mobilesport.ch/assets/lbwp-cdn/mobilesport/files/2012/11/Band_2_Broschuere_5.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 57,
+   "t3": 56,
+   "byGubun": {
+    "v3.0 보존": 57,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
    "note": "",
    "batch": "v1.0·v2.0",
-   "usedTotal": 27,
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "W",
    "short": "Wirszing (2016)",
-   "country": "독일·스위스 자료"
+   "cite": "Wirszing, D. (2016). Psychomotorischer Sportunterricht Teil 1: Spiele ohne Gewinner! (Veranstaltungs-Nr. 1610A2601, Fortbildung 08.11.2016). Hamburg: Landesinstitut für Lehrerbildung und Schulentwicklung (LI Hamburg).",
+   "kind": "연수·교재 PDF (5쪽)",
+   "url": "https://grundschule-ballerstaedtweg.hamburg.de/wp-content/uploads/sites/733/2021/02/8-Spiele-ohne-Gewinner-D.-Wirszing-2016.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 27,
+   "t3": 7,
+   "byGubun": {
+    "v3.0 보존": 27,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "DAKP1",
+   "short": "dakp (o.J.) Kleine Spiel-Ideen mit Alltagsmaterial",
+   "cite": "dakp e.V. (Deutsche Akademie – Aktionskreis Psychomotorik) (o. J.). Kleine Spiel-Ideen mit Alltagsmaterial. [PDF]",
+   "kind": "심리운동 협회 실습 자료 PDF (일상 재료 놀이)",
+   "url": "https://psychomotorik.com/wp-content/uploads/Kleine-Spiel-Ideen-mit-Alltagsmaterial.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 21,
+   "t3": 20,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 21,
+    "v3.2 예외재설계": 0
+   },
+   "note": "v3.1 신규 발굴 — 컵·접이식 자·신문지·맥주컵 받침 등 생활 재료 중심의 독일 심리운동 실습 자료.",
+   "batch": "v3.1 신규 발굴",
+   "country": "독일",
+   "seen": null
+  },
+  {
+   "key": "DAKP2",
+   "short": "dakp (o.J.) Spielideen mit Alltagsmaterial Teil II",
+   "cite": "dakp e.V. (Deutsche Akademie – Aktionskreis Psychomotorik) (o. J.). Spielideen mit Alltagsmaterial Teil II. [PDF]",
+   "kind": "심리운동 협회 실습 자료 PDF (일상 재료 놀이 II)",
+   "url": "https://psychomotorik.com/wp-content/uploads/Spielideen-mit-Alltagsmaterial-II.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 20,
+   "t3": 20,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 20,
+    "v3.2 예외재설계": 0
+   },
+   "note": "v3.1 신규 발굴 — 『Spielideen mit Alltagsmaterial』 후속 편.",
+   "batch": "v3.1 신규 발굴",
+   "country": "독일",
+   "seen": null
   },
   {
    "key": "N",
+   "short": "Niedersachsen (2018)",
    "cite": "Niedersächsisches Kultusministerium (Hrsg.). (2018). Lernen braucht Bewegung: Spiele und Anregungen für das Bewegungslernen (Nachdruck November 2018). Hannover.",
    "kind": "주(州) 교육부 공식 자료집 PDF (28쪽)",
-   "seen": 58,
-   "usedV10": 16,
-   "usedV20": 3,
-   "usedV21": 0,
-   "t3": 15,
    "url": "https://www.mk.niedersachsen.de/download/5372/Broschuere_Lernen_braucht_Bewegung_-_Spiele_und_Anregungen_fuer_das_Bewegungslernen_Nachdruck_2018.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 20,
+   "t3": 16,
+   "byGubun": {
+    "v3.0 보존": 20,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
    "note": "",
    "batch": "v1.0·v2.0",
-   "usedTotal": 19,
-   "short": "Niedersachsen (2018)",
-   "country": "독일·스위스 자료"
+   "country": "독일·스위스 자료",
+   "seen": null
   },
   {
-   "key": "B",
-   "cite": "Beudels, W. (2013). Unaufmerksame und rastlose Kinder in der Kindertagesstätte: Ein Beitrag zur frühen bewegten Förderung. Praxis der Psychomotorik, 38(1), 37–43.",
-   "kind": "심리운동 학술지 실천 사례 PDF (7쪽)",
-   "seen": 8,
-   "usedV10": 7,
-   "usedV20": 0,
-   "usedV21": 0,
-   "t3": 7,
-   "url": "https://www.erzieherin.de/files/paedagogischepraxis/Psycho-1-13-Beudels.pdf",
+   "key": "PMT",
+   "short": "PMT SZV Affoltern (o.J.) Feinmotorische Förderung im Alltag",
+   "cite": "Psychomotorik-Therapiestelle SZV Bezirk Affoltern (o. J.). Feinmotorische Förderung im Alltag. [Online-Ressource]",
+   "kind": "스위스 심리운동치료 기관 일상 소근육 자료",
+   "url": "https://www.schulzweckverband.ch/pmt/downloads/feinmotorikideen",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 19,
+   "t3": 19,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 19,
+    "v3.2 예외재설계": 0
+   },
    "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 7,
-   "short": "Beudels (2013)",
-   "country": "독일·스위스 자료"
+   "batch": "v3.1 신규 발굴",
+   "country": "스위스",
+   "seen": null
+  },
+  {
+   "key": "DAKP3",
+   "short": "dakp (o.J.) Psychomotorik steckt überall drin!",
+   "cite": "dakp e.V. (Deutsche Akademie – Aktionskreis Psychomotorik) (o. J.). Psychomotorik steckt überall drin! Psychomotorik im Alltag. [PDF]",
+   "kind": "심리운동 협회 실습 자료 PDF (일상 속 심리운동)",
+   "url": "https://psychomotorik.com/wp-content/uploads/Psychomotorik-steckt-ueberall-drin.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 18,
+   "t3": 18,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 18,
+    "v3.2 예외재설계": 0
+   },
+   "note": "v3.1 신규 발굴 — 정원·마트·공원·정리·가정 등 일상 상황 속 심리운동.",
+   "batch": "v3.1 신규 발굴",
+   "country": "독일",
+   "seen": null
   },
   {
    "key": "L",
+   "short": "Lensing-Conrady (2014)",
    "cite": "Lensing-Conrady, R. (2014). Mathe in Bewegung – vom Körperraum zum Zahlenraum. Praxis der Psychomotorik, 39(2), 66–74.",
    "kind": "심리운동 학술지 실천 예시 PDF (9쪽)",
-   "seen": 30,
-   "usedV10": 16,
-   "usedV20": 0,
-   "usedV21": 0,
-   "t3": 12,
    "url": "https://www.psychomotorik-bonn.de/wp-content/uploads/2019/02/praxis-psychomotorik_rudolf-lensing-conrady_201402__mathematik-in-bewegung_S66.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 16,
+   "t3": 12,
+   "byGubun": {
+    "v3.0 보존": 16,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
    "note": "",
    "batch": "v1.0·v2.0",
-   "usedTotal": 16,
-   "short": "Lensing-Conrady (2014)",
-   "country": "독일·스위스 자료"
+   "country": "독일·스위스 자료",
+   "seen": null
   },
   {
    "key": "S",
+   "short": "Stachelhaus (2005)",
    "cite": "Stachelhaus, A. (2005). ÜPS! Übungsprogramme für den psychomotorisch-orientierten Sportunterricht (Reihe Motorik, Bd. 27). Schorndorf: Hofmann. [출판사 제공 미리보기 PDF]",
    "kind": "출판 활동집(미리보기 PDF, 13쪽)",
-   "seen": 14,
-   "usedV10": 11,
-   "usedV20": 0,
-   "usedV21": 0,
-   "t3": 1,
    "url": "https://www.sportfachbuch.de/pdfs/7027.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 12,
+   "t3": 1,
+   "byGubun": {
+    "v3.0 보존": 12,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
    "note": "",
    "batch": "v1.0·v2.0",
-   "usedTotal": 11,
-   "short": "Stachelhaus (2005)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "O",
-   "cite": "Sigg, C., & Schlüter, G. (2019). Psychomotorisches Bewegungsangebot für Menschen mit schwerer geistiger und mehrfacher Behinderung (Trainingshandbuch, Stand 27.02.2019). Special Olympics Deutschland.",
-   "kind": "국가 장애인스포츠기구 실천 핸드북 PDF (13쪽)",
-   "seen": 9,
-   "usedV10": 8,
-   "usedV20": 0,
-   "usedV21": 0,
-   "t3": 8,
-   "url": "https://specialolympics.de/fileadmin/Landesverbaende/Baden-Wuerttemberg/PDF/Psychomotorisches_Angebot/PBA_Trainingshandbuch_kurz.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 8,
-   "short": "Special Olympics Deutschland (2019)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "C",
-   "cite": "Firmin, F., & Messmer, R. (1997). Lehrmittel Sporterziehung, Band 2: Vorschule – Broschüre 5 «Spielen». Bern: Eidgenössische Sportkommission / Verlag SVSS.",
-   "kind": "스위스 연방 체육 교재 PDF (31쪽)",
-   "seen": 84,
-   "usedV10": 17,
-   "usedV20": 3,
-   "usedV21": 0,
-   "t3": 19,
-   "url": "https://www.mobilesport.ch/assets/lbwp-cdn/mobilesport/files/2012/11/Band_2_Broschuere_5.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 20,
-   "short": "Firmin & Messmer (1997)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "KSB",
-   "cite": "KSB Lippe e.V. & Stadt Detmold. Inklusiver Sport – Spielesammlung: Spielekarten A4 Vielfalt (Projekt SpielFalt).",
-   "kind": "스포츠협회 통합체육 놀이카드 PDF (31쪽, 놀이 31개)",
-   "seen": 30,
-   "usedV10": 0,
-   "usedV20": 4,
-   "usedV21": 0,
-   "t3": 4,
-   "url": "https://www.ksb-lippe.de/fileadmin/co_system/lippe/media/KSB_Spielekarten_A4_Spielfalt.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 4,
-   "short": "KSB Lippe & Stadt Detmold (SpielFalt)",
-   "country": "한국 누리과정"
+   "country": "독일·스위스 자료",
+   "seen": null
   },
   {
    "key": "SL",
+   "short": "Stiftung Lesen (2023)",
    "cite": "Stiftung Lesen (Hrsg.). (2023). Die Welt der Gefühle entdecken: mit aktuellen Kinderbüchern in der Kita. Mainz: Stiftung Lesen.",
    "kind": "독서·정서교육 실천 자료 PDF (12쪽)",
-   "seen": 21,
-   "usedV10": 0,
-   "usedV20": 11,
-   "usedV21": 0,
-   "t3": 11,
    "url": "https://www.stiftunglesen.de/fileadmin/Kitaportal/Kinder_in_Krippe_und_Kita/Gefuehle_im_Kita-Alltag/Begleitheft_Gefuehle.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
+   "type": "독일·유럽 심리운동",
    "usedTotal": 11,
-   "short": "Stiftung Lesen (2023)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "VZ",
-   "cite": "Verbraucherzentrale Baden-Württemberg. Kita-Ideen-Box EXTRAS A–E: Krümel und Klecksi (Hände waschen, Spülen, Hygiene in der Küche, Gestalten).",
-   "kind": "소비자교육 키타 활동자료 PDF (12쪽)",
-   "seen": 5,
-   "usedV10": 0,
-   "usedV20": 2,
-   "usedV21": 0,
-   "t3": 2,
-   "url": "https://www.verbraucherzentrale-bawue.de/media/35191/download?file=Kita-Ideen-Box_EXTRAS_A-E.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 2,
-   "short": "Verbraucherzentrale BW (Kita-Ideen-Box)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "UKH",
-   "cite": "Unfallkasse Hessen & Landesverkehrswacht Hessen e.V. (2025). Immer sicher unterwegs – Spielerisch sicher zur Schule: Spiele, Übungen, Training (2-046).",
-   "kind": "산재보험기관 교통안전 활동 PDF (2쪽)",
-   "seen": 11,
-   "usedV10": 0,
-   "usedV20": 2,
-   "usedV21": 0,
-   "t3": 2,
-   "url": "https://www.ukh.de/fileadmin/Medien/Medien/Kita_Schule/Molli_und_Walli/ISU_2025/2-046_MuW_ISU_Spielerisch-sicher-zur-Schule_2025.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 2,
-   "short": "Unfallkasse Hessen (2025)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "UDV",
-   "cite": "Unfallforschung der Versicherer (UDV) im GDV (2021). Verkehrserziehung leicht gemacht: Praxishilfe für Pädagogen und Verkehrserzieher.",
-   "kind": "교통안전 교육 실천 PDF (60쪽)",
-   "seen": 17,
-   "usedV10": 0,
-   "usedV20": 1,
-   "usedV21": 0,
-   "t3": 1,
-   "url": "https://www.udv.de/resource/blob/80026/6614598bbbaf478ee4d8959e8b8cdbc4/verkehrserziehung-leicht-gemacht-data.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 1,
-   "short": "UDV/GDV (2021)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "PAP",
-   "cite": "Papilio gemeinnützige GmbH. Meins-deins-unser-Spiel (Papilio-3bis6).",
-   "kind": "예방 프로그램 실천 자료 PDF (5쪽)",
-   "seen": 1,
-   "usedV10": 0,
-   "usedV20": 1,
-   "usedV21": 0,
-   "t3": 1,
-   "url": "https://www.papilio.de/files/papilio/red/download/papilio-3bis6_meins-deins-unser-spiel.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 1,
-   "short": "Papilio (Meins-deins-unser-Spiel)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "BW",
-   "cite": "Ministerium für Inneres, Digitalisierung und Migration Baden-Württemberg (Hrsg.). (2020). Prävention im Kindergarten: Präventive Spiele.",
-   "kind": "주(州) 정부 예방교육 자료집 PDF (103쪽)",
-   "seen": 39,
-   "usedV10": 0,
-   "usedV20": 2,
-   "usedV21": 0,
-   "t3": 2,
-   "url": "https://im.baden-wuerttemberg.de/fileadmin/redaktion/m-im/intern/dateien/publikationen/202004_-_Praevention_im_Kindergarten.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 2,
-   "short": "BW Prävention im Kindergarten (2020)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "WET",
-   "cite": "Schulische Heilpädagoginnen des Kindergartens Wettingen. Förderangebote: Schuhsalat, Reissverschluss, Knöpfe; Scherenschnitte; Hüpfen, Laufen und Springen.",
-   "kind": "스위스 유치원 특별지원 활동자료 PDF (3쪽)",
-   "seen": 3,
-   "usedV10": 0,
-   "usedV20": 2,
-   "usedV21": 0,
-   "t3": 2,
-   "url": "https://kindergarten.schule-wettingen.ch/get_file/display_document/1370.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 2,
-   "short": "Kindergarten Wettingen (2020)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "K3",
-   "cite": "보건복지부 (2013). 3세 누리과정에 기초한 어린이집 프로그램: 총론. 서울: 보건복지부.",
-   "kind": "국가 보육과정 프로그램 PDF (248쪽)",
-   "seen": 104,
-   "usedV10": 0,
-   "usedV20": 3,
-   "usedV21": 0,
-   "t3": 3,
-   "url": "http://movie.educare.or.kr/curri/3/3-1.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 3,
-   "short": "보건복지부 (2013) 3세 프로그램",
-   "country": "한국 누리과정"
-  },
-  {
-   "key": "K4",
-   "cite": "보건복지부 (2013). 4세 누리과정에 기초한 어린이집 프로그램: 총론. 서울: 보건복지부.",
-   "kind": "국가 보육과정 프로그램 PDF (270쪽)",
-   "seen": 104,
-   "usedV10": 0,
-   "usedV20": 19,
-   "usedV21": 0,
-   "t3": 19,
-   "url": "http://movie.educare.or.kr/curri/4/4-1.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 19,
-   "short": "보건복지부 (2013) 4세 프로그램",
-   "country": "한국 누리과정"
-  },
-  {
-   "key": "BT",
-   "cite": "Hansen, R. (2019). Mitentscheiden und Mithandeln in der Kita: Umgang mit Regeln und Regelbrüchen. Bertelsmann Stiftung Sommerakademie 2019 발표자료.",
-   "kind": "재단 심포지엄 발표자료 PDF (29쪽)",
-   "seen": 1,
-   "usedV10": 0,
-   "usedV20": 1,
-   "usedV21": 0,
-   "t3": 1,
-   "url": "https://www.bertelsmann-stiftung.de/fileadmin/files/Projekte/Jungbewegt/Sommerakademie_2019/Anlage_8_Fachforum_Regeln_in_Kitas.pdf",
-   "note": "",
-   "batch": "v1.0·v2.0",
-   "usedTotal": 1,
-   "short": "Hansen/Bertelsmann (2019)",
-   "country": "독일·스위스 자료"
-  },
-  {
-   "key": "K3B2",
-   "cite": "보건복지부 (2013). 3세 누리과정 교사용 지도서 ②: 유치원/어린이집과 친구 · 봄·여름·가을·겨울. 서울: 보건복지부.",
-   "kind": "국가 보육·교육과정 교사용 지도서 PDF (420쪽, 활동 132개)",
-   "seen": 132,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 11,
    "t3": 11,
-   "url": "http://movie.educare.or.kr/curri/3/3-2.pdf",
-   "note": "v2.0 작업 시 내려받아 두고 v2.1에서 처음 수록(규칙 정하기·옷차림·화장실·도움 요청 등 11개).",
-   "batch": "v2.1 신규",
-   "usedTotal": 11,
-   "short": "보건복지부 (2013) 3세 교사용 지도서 ②",
-   "country": "한국 누리과정"
+   "byGubun": {
+    "v3.0 보존": 11,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
   },
   {
-   "key": "K3B3",
-   "cite": "보건복지부 (2013). 3세 누리과정 교사용 지도서 ③: 동식물과 자연 · 나와 가족. 서울: 보건복지부.",
-   "kind": "국가 보육·교육과정 교사용 지도서 PDF (424쪽, 활동 145개)",
-   "seen": 145,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 11,
-   "t3": 11,
-   "url": "http://movie.educare.or.kr/curri/3/3-3.pdf",
-   "note": "v2.0 작업 시 내려받아 두고 v2.1에서 처음 수록(감정·자기개념·화장실 예절·자기 몸 보호 등 11개).",
-   "batch": "v2.1 신규",
-   "usedTotal": 11,
-   "short": "보건복지부 (2013) 3세 교사용 지도서 ③",
-   "country": "한국 누리과정"
+   "key": "DGUV",
+   "short": "DGUV (2023) Information 202-062",
+   "cite": "Deutsche Gesetzliche Unfallversicherung (DGUV) (2023). DGUV Information 202-062: Wahrnehmungs- und Bewegungsförderung in Kindertageseinrichtungen. Berlin: DGUV.",
+   "kind": "법정 재해보험기관 정보자료 PDF (지각별 원전 활동 58종 중 수록)",
+   "url": "https://publikationen.dguv.de/widgets/pdf/download/article/1425",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 9,
+   "t3": 9,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 9,
+    "v3.2 예외재설계": 0
+   },
+   "note": "v3.1 신규 발굴 — 키네스테틱·촉각·청각·시각 지각별 원전 활동.",
+   "batch": "v3.1 신규 발굴",
+   "country": "독일",
+   "seen": null
   },
   {
-   "key": "K3B4",
-   "cite": "보건복지부 (2013). 3세 누리과정 교사용 지도서 ④: 우리 동네 · 건강과 안전. 서울: 보건복지부.",
-   "kind": "국가 보육·교육과정 교사용 지도서 PDF (380쪽, 활동 113개)",
-   "seen": 113,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 15,
-   "t3": 15,
-   "url": "http://movie.educare.or.kr/curri/3/3-4.pdf",
-   "note": "v2.1에서 새로 내려받아 수록(먹기·손씻기·교통안전·위험 대처 등 15개).",
-   "batch": "v2.1 신규",
-   "usedTotal": 15,
-   "short": "보건복지부 (2013) 3세 교사용 지도서 ④",
-   "country": "한국 누리과정"
-  },
-  {
-   "key": "K3B5",
-   "cite": "보건복지부 (2013). 3세 누리과정 교사용 지도서 ⑤: 우리나라 · 교통 기관. 서울: 보건복지부.",
-   "kind": "국가 보육·교육과정 교사용 지도서 PDF (384쪽, 활동 121개)",
-   "seen": 121,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 1,
-   "t3": 1,
-   "url": "http://movie.educare.or.kr/curri/3/3-5.pdf",
-   "note": "v2.1에서 새로 내려받아 수록(신호등·교통안전 1개).",
-   "batch": "v2.1 신규",
-   "usedTotal": 1,
-   "short": "보건복지부 (2013) 3세 교사용 지도서 ⑤",
-   "country": "한국 누리과정"
-  },
-  {
-   "key": "K4B2",
-   "cite": "보건복지부 (2013). 4세 누리과정 교사용 지도서 ②: 유치원/어린이집과 친구 · 봄·여름·가을·겨울. 서울: 보건복지부.",
-   "kind": "국가 보육·교육과정 교사용 지도서 PDF (432쪽, 활동 141개)",
-   "seen": 141,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 10,
-   "t3": 10,
-   "url": "http://movie.educare.or.kr/curri/4/4-2.pdf",
-   "note": "v2.1에서 새로 내려받아 수록(규칙 정하기·규칙 바꾸기·표정 읽기·옷차림 등 10개).",
-   "batch": "v2.1 신규",
-   "usedTotal": 10,
-   "short": "보건복지부 (2013) 4세 교사용 지도서 ②",
-   "country": "한국 누리과정"
-  },
-  {
-   "key": "K4B3",
-   "cite": "보건복지부 (2013). 4세 누리과정 교사용 지도서 ③: 나와 가족 · 동식물과 자연. 서울: 보건복지부.",
-   "kind": "국가 보육·교육과정 교사용 지도서 PDF (418쪽, 활동 145개)",
-   "seen": 145,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 13,
-   "t3": 13,
-   "url": "http://movie.educare.or.kr/curri/4/4-3.pdf",
-   "note": "v2.1에서 새로 내려받아 수록(거절·감정 인식·자기개념·규칙 바꾸기 13개).",
-   "batch": "v2.1 신규",
-   "usedTotal": 13,
-   "short": "보건복지부 (2013) 4세 교사용 지도서 ③",
-   "country": "한국 누리과정"
-  },
-  {
-   "key": "K4B4",
-   "cite": "보건복지부 (2013). 4세 누리과정 교사용 지도서 ④: 건강과 안전 · 우리 동네. 서울: 보건복지부.",
-   "kind": "국가 보육·교육과정 교사용 지도서 PDF (426쪽, 활동 122개)",
-   "seen": 122,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 20,
-   "t3": 20,
-   "url": "http://movie.educare.or.kr/curri/4/4-4.pdf",
-   "note": "v2.1에서 새로 내려받아 수록(위생·안전·먹기·규칙 바꾸기 20개).",
-   "batch": "v2.1 신규",
-   "usedTotal": 20,
-   "short": "보건복지부 (2013) 4세 교사용 지도서 ④",
-   "country": "한국 누리과정"
-  },
-  {
-   "key": "K4B5",
-   "cite": "보건복지부 (2013). 4세 누리과정 교사용 지도서 ⑤: 우리나라 · 교통 기관. 서울: 보건복지부.",
-   "kind": "국가 보육·교육과정 교사용 지도서 PDF (374쪽, 활동 124개)",
-   "seen": 124,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 8,
-   "t3": 8,
-   "url": "http://movie.educare.or.kr/curri/4/4-5.pdf",
-   "note": "v2.1에서 새로 내려받아 수록(규칙 바꾸기·교통안전 8개).",
-   "batch": "v2.1 신규",
+   "key": "O",
+   "short": "Special Olympics Deutschland (2019)",
+   "cite": "Sigg, C., & Schlüter, G. (2019). Psychomotorisches Bewegungsangebot für Menschen mit schwerer geistiger und mehrfacher Behinderung (Trainingshandbuch, Stand 27.02.2019). Special Olympics Deutschland.",
+   "kind": "국가 장애인스포츠기구 실천 핸드북 PDF (13쪽)",
+   "url": "https://specialolympics.de/fileadmin/Landesverbaende/Baden-Wuerttemberg/PDF/Psychomotorisches_Angebot/PBA_Trainingshandbuch_kurz.pdf",
+   "type": "독일·유럽 심리운동",
    "usedTotal": 8,
-   "short": "보건복지부 (2013) 4세 교사용 지도서 ⑤",
-   "country": "한국 누리과정"
+   "t3": 8,
+   "byGubun": {
+    "v3.0 보존": 8,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "PSYMO",
+   "short": "psymo.ch (o.J.) Ideensammlung Bewegung",
+   "cite": "Psychomotoriktherapie Region Wil–Uzwil–Flawil (o. J.). Ideensammlung Bewegungsspiele. [PDF]",
+   "kind": "스위스 심리운동치료 기관 활동 모음 PDF",
+   "url": "https://www.psymo.ch/download/CFrFOOuWUQE/Ideensammlung-Bewegungsspiele_neu.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 8,
+   "t3": 8,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 8,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v3.1 신규 발굴",
+   "country": "스위스",
+   "seen": null
+  },
+  {
+   "key": "B",
+   "short": "Beudels (2013)",
+   "cite": "Beudels, W. (2013). Unaufmerksame und rastlose Kinder in der Kindertagesstätte: Ein Beitrag zur frühen bewegten Förderung. Praxis der Psychomotorik, 38(1), 37–43.",
+   "kind": "심리운동 학술지 실천 사례 PDF (7쪽)",
+   "url": "https://www.erzieherin.de/files/paedagogischepraxis/Psycho-1-13-Beudels.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 7,
+   "t3": 7,
+   "byGubun": {
+    "v3.0 보존": 7,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
   },
   {
    "key": "DVW",
+   "short": "Deutsche Verkehrswacht Jahresuhr (Emil)",
    "cite": "Deutsche Verkehrswacht. Verkehrssicherheit von Kindern spielerisch fördern mit Emil – Sicher durch den Straßenverkehr (Jahresuhr, Begleitbroschüre). Berlin: Deutsche Verkehrswacht.",
    "kind": "독일 교통안전협회 유아 교통교육 자료 PDF (32쪽, 12개 월별 주제)",
-   "seen": 15,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 6,
-   "t3": 6,
    "url": "https://shop.verkehrswacht.de/mediafiles/Sonstiges/DVW_Jahresuhr_Begleitheft_final.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 6,
+   "t3": 6,
+   "byGubun": {
+    "v3.0 보존": 6,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
    "note": "v2.0 작업 시 받아 둔 PDF에서 v2.1에 처음 수록(교통표지판 퀴즈·보도 걷기·안전하게 길 건너기·횡단보도 코스·어둠 속 디스코·헬멧 시범 실험 6개).",
    "batch": "v2.1 신규",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "ZHFM",
+   "short": "Stadt Zürich (2026) Ideenbox – Feinmotorik",
+   "cite": "Stadt Zürich, Fachstelle Psychomotoriktherapie (2026). Ideenbox – Feinmotorik: Spielideen. Zürich: Stadt Zürich.",
+   "kind": "스위스 취리히시 심리운동치료 전문기관 카드 자료 PDF (소근육)",
+   "url": "https://www.stadt-zuerich.ch/content/dam/web/de/bildung/volksschule/unterstuetzung-foerderung/psychomotoriktherapie/ideenbox/feinmotorik.pdf",
+   "type": "독일·유럽 심리운동",
    "usedTotal": 6,
-   "short": "Deutsche Verkehrswacht Jahresuhr (Emil)",
-   "country": "독일·스위스 자료"
+   "t3": 6,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 6,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v3.1 신규 발굴",
+   "country": "스위스",
+   "seen": null
+  },
+  {
+   "key": "ZHS",
+   "short": "Stadt Zürich (2026) Ideenbox – Sozio-Emotionalität",
+   "cite": "Stadt Zürich, Fachstelle Psychomotoriktherapie (2026). Ideenbox – Sozio-Emotionalität: Spielideen. Zürich: Stadt Zürich.",
+   "kind": "스위스 취리히시 심리운동치료 전문기관 카드 자료 PDF (사회정서)",
+   "url": "https://www.stadt-zuerich.ch/content/dam/web/de/bildung/volksschule/unterstuetzung-foerderung/psychomotoriktherapie/ideenbox/sozio-emotionalitaet.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 6,
+   "t3": 6,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 6,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v3.1 신규 발굴",
+   "country": "스위스",
+   "seen": null
+  },
+  {
+   "key": "KSB",
+   "short": "KSB Lippe & Stadt Detmold (SpielFalt)",
+   "cite": "KSB Lippe e.V. & Stadt Detmold. Inklusiver Sport – Spielesammlung: Spielekarten A4 Vielfalt (Projekt SpielFalt).",
+   "kind": "스포츠협회 통합체육 놀이카드 PDF (31쪽, 놀이 31개)",
+   "url": "https://www.ksb-lippe.de/fileadmin/co_system/lippe/media/KSB_Spielekarten_A4_Spielfalt.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 5,
+   "t3": 4,
+   "byGubun": {
+    "v3.0 보존": 5,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "ZHEX",
+   "short": "Stadt Zürich (2026) Ideenbox – Exekutive Funktionen",
+   "cite": "Stadt Zürich, Fachstelle Psychomotoriktherapie (2026). Ideenbox – Exekutive Funktionen: Spielideen. Zürich: Stadt Zürich.",
+   "kind": "스위스 취리히시 심리운동치료 전문기관 카드 자료 PDF (실행기능)",
+   "url": "https://www.stadt-zuerich.ch/content/dam/web/de/bildung/volksschule/unterstuetzung-foerderung/psychomotoriktherapie/ideenbox/exekutive-funktionen.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 5,
+   "t3": 5,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 5,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v3.1 신규 발굴",
+   "country": "스위스",
+   "seen": null
+  },
+  {
+   "key": "ZHGM",
+   "short": "Stadt Zürich (2026) Ideenbox – Grobmotorik",
+   "cite": "Stadt Zürich, Fachstelle Psychomotoriktherapie (2026). Ideenbox – Grobmotorik: Spielideen. Zürich: Stadt Zürich.",
+   "kind": "스위스 취리히시 심리운동치료 전문기관 카드 자료 PDF (대근육)",
+   "url": "https://www.stadt-zuerich.ch/content/dam/web/de/bildung/volksschule/unterstuetzung-foerderung/psychomotoriktherapie/ideenbox/grobmotorik.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 5,
+   "t3": 5,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 5,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v3.1 신규 발굴",
+   "country": "스위스",
+   "seen": null
   },
   {
    "key": "KIN",
+   "short": "Derks & Blattmann (2025) Kleinstkinder",
    "cite": "Derks, K., & Blattmann, S. (2025). Grenzen setzen: „Ich bin stark & sage Nein!“. Kleinstkinder 6/2025, 22–23 (Praxisimpulse). Freiburg: Herder.",
    "kind": "독일 영유아 교육 실천지 PDF (2쪽, Nein-Sagen-Spiele 6개)",
-   "seen": 6,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 3,
-   "t3": 0,
    "url": "https://www.erzieherin.de/files/paedagogischepraxis/kleinstkinder-2025-6-grenzen-setzen-ich-bin-stark-und-sage-nein.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 3,
+   "t3": 0,
+   "byGubun": {
+    "v3.0 보존": 3,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
    "note": "v2.0 작업 시 받아 둔 PDF에서 v2.1에 처음 수록(U3 대상 → 변형 필요: 내 공간 경계·동물의 싫어·뽀뽀는 싫어 등 3개).",
    "batch": "v2.1 신규",
-   "usedTotal": 3,
-   "short": "Derks & Blattmann (2025) Kleinstkinder",
-   "country": "한국 누리과정"
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "BW",
+   "short": "BW Prävention im Kindergarten (2020)",
+   "cite": "Ministerium für Inneres, Digitalisierung und Migration Baden-Württemberg (Hrsg.). (2020). Prävention im Kindergarten: Präventive Spiele.",
+   "kind": "주(州) 정부 예방교육 자료집 PDF (103쪽)",
+   "url": "https://im.baden-wuerttemberg.de/fileadmin/redaktion/m-im/intern/dateien/publikationen/202004_-_Praevention_im_Kindergarten.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 2,
+   "t3": 2,
+   "byGubun": {
+    "v3.0 보존": 2,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "NIFBE",
+   "short": "Zimmer & Martzy (o.J.) Psychomotorik von Anfang an",
+   "cite": "Zimmer, R. & Martzy, F. (o. J.). Psychomotorik von Anfang an (nifbe-Themenheft Nr. 23). Osnabrück: Niedersächsisches Institut für frühkindliche Bildung und Entwicklung (nifbe).",
+   "kind": "독일 초기교육연구소 Themenheft PDF",
+   "url": "https://nifbe.de/wp-content/uploads/2025/02/psychomotorik-online.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 2,
+   "t3": 2,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 2,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v3.1 신규 발굴",
+   "country": "독일",
+   "seen": null
+  },
+  {
+   "key": "UKH",
+   "short": "Unfallkasse Hessen (2025)",
+   "cite": "Unfallkasse Hessen & Landesverkehrswacht Hessen e.V. (2025). Immer sicher unterwegs – Spielerisch sicher zur Schule: Spiele, Übungen, Training (2-046).",
+   "kind": "산재보험기관 교통안전 활동 PDF (2쪽)",
+   "url": "https://www.ukh.de/fileadmin/Medien/Medien/Kita_Schule/Molli_und_Walli/ISU_2025/2-046_MuW_ISU_Spielerisch-sicher-zur-Schule_2025.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 2,
+   "t3": 2,
+   "byGubun": {
+    "v3.0 보존": 2,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "VZ",
+   "short": "Verbraucherzentrale BW (Kita-Ideen-Box)",
+   "cite": "Verbraucherzentrale Baden-Württemberg. Kita-Ideen-Box EXTRAS A–E: Krümel und Klecksi (Hände waschen, Spülen, Hygiene in der Küche, Gestalten).",
+   "kind": "소비자교육 키타 활동자료 PDF (12쪽)",
+   "url": "https://www.verbraucherzentrale-bawue.de/media/35191/download?file=Kita-Ideen-Box_EXTRAS_A-E.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 2,
+   "t3": 2,
+   "byGubun": {
+    "v3.0 보존": 2,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "WET",
+   "short": "Kindergarten Wettingen (2020)",
+   "cite": "Schulische Heilpädagoginnen des Kindergartens Wettingen. Förderangebote: Schuhsalat, Reissverschluss, Knöpfe; Scherenschnitte; Hüpfen, Laufen und Springen.",
+   "kind": "스위스 유치원 특별지원 활동자료 PDF (3쪽)",
+   "url": "https://kindergarten.schule-wettingen.ch/get_file/display_document/1370.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 2,
+   "t3": 2,
+   "byGubun": {
+    "v3.0 보존": 2,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
   },
   {
    "key": "BDKJ",
+   "short": "Knülle (BDKJ/BJA) Grenzen",
    "cite": "Knülle, R. (BDKJ/BJA). „Spielerisch Grenzen erfahren und Grenzen setzen“. BDKJ Gruppenstundentipps.",
    "kind": "독일 가톨릭 청소년연합 예방활동 자료 PDF (1쪽, Übungen 6개)",
-   "seen": 6,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 1,
-   "t3": 0,
    "url": "https://www.bdkj.info/fileadmin/BDKJ/Download-Dateien_Text/Gruppenstundentipps/Thematisches/GS_Genzen.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 1,
+   "t3": 0,
+   "byGubun": {
+    "v3.0 보존": 1,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
    "note": "v2.0 작업 시 받아 둔 PDF에서 v2.1에 처음 수록(ab 8세 → 변형 필요: Nähe und Distanz/Stopp und Halt 등 1개).",
    "batch": "v2.1 신규",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "BT",
+   "short": "Hansen/Bertelsmann (2019)",
+   "cite": "Hansen, R. (2019). Mitentscheiden und Mithandeln in der Kita: Umgang mit Regeln und Regelbrüchen. Bertelsmann Stiftung Sommerakademie 2019 발표자료.",
+   "kind": "재단 심포지엄 발표자료 PDF (29쪽)",
+   "url": "https://www.bertelsmann-stiftung.de/fileadmin/files/Projekte/Jungbewegt/Sommerakademie_2019/Anlage_8_Fachforum_Regeln_in_Kitas.pdf",
+   "type": "독일·유럽 심리운동",
    "usedTotal": 1,
-   "short": "Knülle (BDKJ/BJA) Grenzen",
-   "country": "독일·스위스 자료"
+   "t3": 1,
+   "byGubun": {
+    "v3.0 보존": 1,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
   },
   {
    "key": "BZFE",
+   "short": "BZfE (2019) Schmecken mit allen Sinnen",
    "cite": "Bundeszentrum für Ernährung (BLE) (2019). Schmecken mit allen Sinnen: Der Feinschmeckerkurs (Best.-Nr. 3613). Bonn: BLE.",
    "kind": "독일 연방영양센터 유아 영양교육 자료 PDF (7쪽 발췌본)",
-   "seen": 8,
-   "usedV10": 0,
-   "usedV20": 0,
-   "usedV21": 1,
-   "t3": 1,
    "url": "https://www.ble-medienservice.de/product_attachment/productattachment/download/id/24386ecb8611d387c0fd354ee7073b18f69d7f2b/",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 1,
+   "t3": 1,
+   "byGubun": {
+    "v3.0 보존": 1,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
    "note": "v2.1에서 새로 내려받아 수록(4~7세 Feinschmeckerprinzip·다섯 감각으로 맛보기 1개).",
    "batch": "v2.1 신규",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "PAP",
+   "short": "Papilio (Meins-deins-unser-Spiel)",
+   "cite": "Papilio gemeinnützige GmbH. Meins-deins-unser-Spiel (Papilio-3bis6).",
+   "kind": "예방 프로그램 실천 자료 PDF (5쪽)",
+   "url": "https://www.papilio.de/files/papilio/red/download/papilio-3bis6_meins-deins-unser-spiel.pdf",
+   "type": "독일·유럽 심리운동",
    "usedTotal": 1,
-   "short": "BZfE (2019) Schmecken mit allen Sinnen",
-   "country": "독일·스위스 자료"
+   "t3": 1,
+   "byGubun": {
+    "v3.0 보존": 1,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "STB",
+   "short": "Deinaß (2025) Psychomotorik im Kleinkinderturnen",
+   "cite": "Deinaß, U. (2025). Psychomotorik im Kleinkinderturnen. STB Fachtage Kinderturnen 2025. Schwäbischer Turnerbund (STB).",
+   "kind": "독일 체조협회 연수 스크립트 PDF",
+   "url": "https://www.stb.de/fileadmin/STB.de/Bildung/Bildungshighlights/FT_Elki/2025/NEU_Skript_Psychomotorik.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 1,
+   "t3": 1,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 1,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v3.1 신규 발굴",
+   "country": "독일",
+   "seen": null
+  },
+  {
+   "key": "UDV",
+   "short": "UDV/GDV (2021)",
+   "cite": "Unfallforschung der Versicherer (UDV) im GDV (2021). Verkehrserziehung leicht gemacht: Praxishilfe für Pädagogen und Verkehrserzieher.",
+   "kind": "교통안전 교육 실천 PDF (60쪽)",
+   "url": "https://www.udv.de/resource/blob/80026/6614598bbbaf478ee4d8959e8b8cdbc4/verkehrserziehung-leicht-gemacht-data.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 1,
+   "t3": 1,
+   "byGubun": {
+    "v3.0 보존": 1,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "독일·스위스 자료",
+   "seen": null
+  },
+  {
+   "key": "ZHW",
+   "short": "Stadt Zürich (2026) Ideenbox – Wahrnehmung",
+   "cite": "Stadt Zürich, Fachstelle Psychomotoriktherapie (2026). Ideenbox – Wahrnehmung: Spielideen. Zürich: Stadt Zürich.",
+   "kind": "스위스 취리히시 심리운동치료 전문기관 카드 자료 PDF (지각)",
+   "url": "https://www.stadt-zuerich.ch/content/dam/web/de/bildung/volksschule/unterstuetzung-foerderung/psychomotoriktherapie/ideenbox/wahrnehmung.pdf",
+   "type": "독일·유럽 심리운동",
+   "usedTotal": 1,
+   "t3": 1,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 1,
+    "v3.2 예외재설계": 0
+   },
+   "note": "",
+   "batch": "v3.1 신규 발굴",
+   "country": "스위스",
+   "seen": null
+  },
+  {
+   "key": "KIMT",
+   "short": "김태숙 외 (2017) 심리운동과 말더듬",
+   "cite": "김태숙·김영익·권순우 (2017). 심리운동이 말더듬 아동의 말더듬 형태와 의사소통 태도에 미치는 효과. 특수교육저널: 이론과 실천, 18(3), 85–109. DOI 10.19049/JSPED.2017.18.3.04",
+   "kind": "한국 KCI 학술논문 PDF (특수교육저널: 이론과 실천)",
+   "url": "https://journal.kci.go.kr/jsped/archive/articlePdf?artiId=ART002247597",
+   "type": "한국 심리운동",
+   "usedTotal": 24,
+   "t3": 23,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 24,
+    "v3.2 예외재설계": 0
+   },
+   "note": "v3.1 신규 발굴 — 38회기 중재 프로그램 53종 중 수록.",
+   "batch": "v3.1 신규 발굴",
+   "country": "한국 심리운동 문헌",
+   "seen": null
+  },
+  {
+   "key": "KIM",
+   "short": "김영익·권순우 (2019) 감각통합심리운동",
+   "cite": "김영익·권순우 (2019). 감각통합심리운동이 발달장애학생의 운동능력과 자기효능감에 미치는 효과. 특수교육저널: 이론과 실천, 20(1), 1–22. DOI 10.19049/JSPED.2019.20.1.01",
+   "kind": "한국 KCI 학술논문 PDF (특수교육저널: 이론과 실천)",
+   "url": "https://journal.kci.go.kr/jsped/archive/articlePdf?artiId=ART002451192",
+   "type": "한국 심리운동",
+   "usedTotal": 21,
+   "t3": 20,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 21,
+    "v3.2 예외재설계": 0
+   },
+   "note": "v3.1 신규 발굴 — <표 2> 회기별 감각통합 심리운동 활동 70종 중 수록.",
+   "batch": "v3.1 신규 발굴",
+   "country": "한국 심리운동 문헌",
+   "seen": null
+  },
+  {
+   "key": "JO",
+   "short": "조은경 (2012) 놀이자발성",
+   "cite": "조은경 (2012). 심리운동이 지적장애중학생의 놀이자발성에 미치는 영향 (석사학위논문). 단국대학교 특수교육대학원.",
+   "kind": "한국 석사학위논문 PDF",
+   "url": "http://www.kofod.or.kr/bbs_shop/file_download.php?board_code=sub4_4&board_idx=41301&sel_no=",
+   "type": "한국 심리운동",
+   "usedTotal": 16,
+   "t3": 16,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 16,
+    "v3.2 예외재설계": 0
+   },
+   "note": "v3.1 신규 발굴 — 24회기 활동 24종 중 수록.",
+   "batch": "v3.1 신규 발굴",
+   "country": "한국 심리운동 문헌",
+   "seen": null
+  },
+  {
+   "key": "PARK",
+   "short": "박정숙 (2017) 심리운동과 언어발달지체 유아",
+   "cite": "박정숙 (2017). 심리운동 프로그램이 언어발달지체 유아의 수용 및 표현 언어에 미치는 영향. 특수교육저널: 이론과 실천, 18(1), 51–70. DOI 10.19049/JSPED.2017.18.1.03",
+   "kind": "한국 KCI 학술논문 PDF (특수교육저널: 이론과 실천)",
+   "url": "https://journal.kci.go.kr/jsped/archive/articlePdf?artiId=ART002193215",
+   "type": "한국 심리운동",
+   "usedTotal": 13,
+   "t3": 13,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 13,
+    "v3.2 예외재설계": 0
+   },
+   "note": "v3.1 신규 발굴 — 24회기 활동 24종 중 수록.",
+   "batch": "v3.1 신규 발굴",
+   "country": "한국 심리운동 문헌",
+   "seen": null
+  },
+  {
+   "key": "SONG",
+   "short": "송호준 (2017) 신체경험중심 심리운동",
+   "cite": "송호준 (2017). 신체경험중심 심리운동이 지적장애 아동의 운동성과 적응행동에 미치는 영향. 정서·행동장애연구, 33(1), 199–216. (재수록: bde.or.kr/s/252)",
+   "kind": "한국 학술논문 PDF (정서·행동장애연구)",
+   "url": "https://bde.or.kr/s/252",
+   "type": "한국 심리운동",
+   "usedTotal": 5,
+   "t3": 5,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 5,
+    "v3.2 예외재설계": 0
+   },
+   "note": "v3.1 신규 발굴 — 프로그램 20종 중 수록.",
+   "batch": "v3.1 신규 발굴",
+   "country": "한국 심리운동 문헌",
+   "seen": null
+  },
+  {
+   "key": "K3B4",
+   "short": "보건복지부 (2013) 3세 교사용 지도서 ④",
+   "cite": "보건복지부 (2013). 3세 누리과정 교사용 지도서 ④: 우리 동네 · 건강과 안전. 서울: 보건복지부.",
+   "kind": "국가 보육·교육과정 교사용 지도서 PDF (380쪽, 활동 113개)",
+   "url": "http://movie.educare.or.kr/curri/3/3-4.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 14,
+   "t3": 14,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 14
+   },
+   "note": "v2.1에서 새로 내려받아 수록(먹기·손씻기·교통안전·위험 대처 등 15개).",
+   "batch": "v2.1 신규",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "K4",
+   "short": "보건복지부 (2013) 4세 프로그램",
+   "cite": "보건복지부 (2013). 4세 누리과정에 기초한 어린이집 프로그램: 총론. 서울: 보건복지부.",
+   "kind": "국가 보육과정 프로그램 PDF (270쪽)",
+   "url": "http://movie.educare.or.kr/curri/4/4-1.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 14,
+   "t3": 14,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 14
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "K4B4",
+   "short": "보건복지부 (2013) 4세 교사용 지도서 ④",
+   "cite": "보건복지부 (2013). 4세 누리과정 교사용 지도서 ④: 건강과 안전 · 우리 동네. 서울: 보건복지부.",
+   "kind": "국가 보육·교육과정 교사용 지도서 PDF (426쪽, 활동 122개)",
+   "url": "http://movie.educare.or.kr/curri/4/4-4.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 12,
+   "t3": 12,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 12
+   },
+   "note": "v2.1에서 새로 내려받아 수록(위생·안전·먹기·규칙 바꾸기 20개).",
+   "batch": "v2.1 신규",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "K3B2",
+   "short": "보건복지부 (2013) 3세 교사용 지도서 ②",
+   "cite": "보건복지부 (2013). 3세 누리과정 교사용 지도서 ②: 유치원/어린이집과 친구 · 봄·여름·가을·겨울. 서울: 보건복지부.",
+   "kind": "국가 보육·교육과정 교사용 지도서 PDF (420쪽, 활동 132개)",
+   "url": "http://movie.educare.or.kr/curri/3/3-2.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 7,
+   "t3": 7,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 7
+   },
+   "note": "v2.0 작업 시 내려받아 두고 v2.1에서 처음 수록(규칙 정하기·옷차림·화장실·도움 요청 등 11개).",
+   "batch": "v2.1 신규",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "K3B3",
+   "short": "보건복지부 (2013) 3세 교사용 지도서 ③",
+   "cite": "보건복지부 (2013). 3세 누리과정 교사용 지도서 ③: 동식물과 자연 · 나와 가족. 서울: 보건복지부.",
+   "kind": "국가 보육·교육과정 교사용 지도서 PDF (424쪽, 활동 145개)",
+   "url": "http://movie.educare.or.kr/curri/3/3-3.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 4,
+   "t3": 4,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 4
+   },
+   "note": "v2.0 작업 시 내려받아 두고 v2.1에서 처음 수록(감정·자기개념·화장실 예절·자기 몸 보호 등 11개).",
+   "batch": "v2.1 신규",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "K3B5",
+   "short": "보건복지부 (2013) 3세 교사용 지도서 ⑤",
+   "cite": "보건복지부 (2013). 3세 누리과정 교사용 지도서 ⑤: 우리나라 · 교통 기관. 서울: 보건복지부.",
+   "kind": "국가 보육·교육과정 교사용 지도서 PDF (384쪽, 활동 121개)",
+   "url": "http://movie.educare.or.kr/curri/3/3-5.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 4,
+   "t3": 4,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 4
+   },
+   "note": "v2.1에서 새로 내려받아 수록(신호등·교통안전 1개).",
+   "batch": "v2.1 신규",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "K3",
+   "short": "보건복지부 (2013) 3세 프로그램",
+   "cite": "보건복지부 (2013). 3세 누리과정에 기초한 어린이집 프로그램: 총론. 서울: 보건복지부.",
+   "kind": "국가 보육과정 프로그램 PDF (248쪽)",
+   "url": "http://movie.educare.or.kr/curri/3/3-1.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 3,
+   "t3": 3,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 3
+   },
+   "note": "",
+   "batch": "v1.0·v2.0",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "K4B2",
+   "short": "보건복지부 (2013) 4세 교사용 지도서 ②",
+   "cite": "보건복지부 (2013). 4세 누리과정 교사용 지도서 ②: 유치원/어린이집과 친구 · 봄·여름·가을·겨울. 서울: 보건복지부.",
+   "kind": "국가 보육·교육과정 교사용 지도서 PDF (432쪽, 활동 141개)",
+   "url": "http://movie.educare.or.kr/curri/4/4-2.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 3,
+   "t3": 3,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 3
+   },
+   "note": "v2.1에서 새로 내려받아 수록(규칙 정하기·규칙 바꾸기·표정 읽기·옷차림 등 10개).",
+   "batch": "v2.1 신규",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "K4B3",
+   "short": "보건복지부 (2013) 4세 교사용 지도서 ③",
+   "cite": "보건복지부 (2013). 4세 누리과정 교사용 지도서 ③: 나와 가족 · 동식물과 자연. 서울: 보건복지부.",
+   "kind": "국가 보육·교육과정 교사용 지도서 PDF (418쪽, 활동 145개)",
+   "url": "http://movie.educare.or.kr/curri/4/4-3.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 1,
+   "t3": 1,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 1
+   },
+   "note": "v2.1에서 새로 내려받아 수록(거절·감정 인식·자기개념·규칙 바꾸기 13개).",
+   "batch": "v2.1 신규",
+   "country": "한국 누리과정",
+   "seen": null
+  },
+  {
+   "key": "K4B5",
+   "short": "보건복지부 (2013) 4세 교사용 지도서 ⑤",
+   "cite": "보건복지부 (2013). 4세 누리과정 교사용 지도서 ⑤: 우리나라 · 교통 기관. 서울: 보건복지부.",
+   "kind": "국가 보육·교육과정 교사용 지도서 PDF (374쪽, 활동 124개)",
+   "url": "http://movie.educare.or.kr/curri/4/4-5.pdf",
+   "type": "누리과정 재설계(예외)",
+   "usedTotal": 1,
+   "t3": 1,
+   "byGubun": {
+    "v3.0 보존": 0,
+    "v3.1 신규": 0,
+    "v3.2 예외재설계": 1
+   },
+   "note": "v2.1에서 새로 내려받아 수록(규칙 바꾸기·교통안전 8개).",
+   "batch": "v2.1 신규",
+   "country": "한국 누리과정",
+   "seen": null
   }
- ]
+ ],
+ "whatsNew": [
+  {
+   "k": "활동 수",
+   "before": "v2.1 256선",
+   "after": "v3.2 448선 (D1 60 · D2 60 · D3 60 · D4 60 · D5 131 · D6 77)"
+  },
+  {
+   "k": "분류 체계",
+   "before": "6개 영역 · 26개 하위항목 (2단계)",
+   "after": "D1~D6 6개 대영역 · 18개 중분류 · 56개 세부요소 (3단계 계층)"
+  },
+  {
+   "k": "출처 구성",
+   "before": "문헌 30종",
+   "after": "문헌 48종 — 독일·유럽 심리운동 306 · 한국 심리운동 79 · 누리과정 재설계(예외) 63"
+  },
+  {
+   "k": "상세 가이드",
+   "before": "완성 원고 4편(블로그 2편 + 입학·장학 2편)",
+   "after": "448선 전편 상세 가이드 열람 (v3.2 원고 440편 + v2.1 원고 8편) · 열 때만 불러오는 온디맨드"
+  },
+  {
+   "k": "T3(4~7세) 적합도",
+   "before": "적합 213 · 변형 필요 41 · 타 연령 중심 2",
+   "after": "적합 400 · 변형 필요 46 · 타 연령 중심 2"
+  },
+  {
+   "k": "공개 기준",
+   "before": "v2.1 마스터 (2026-12-28)",
+   "after": "v3.2 마스터 01_전체목록_v3.2 448행 (2026-12-29) 그대로"
+  }
+ ],
+ "v33Note": "v3.3 P1 패치(별도 진행, 2026-12-30): `D1~D7 v1.1` 새 코드 기준 P1 7건 보강 37편(패치본 32편 + 신규 5편)이 `downloads/활동안_v33_P1/`에서 별도로 진행 중입니다. 이 웹 북은 v3.2 448선(2026-12-29 확정) 기준이며 v3.3 P1 패치는 아직 반영하지 않았습니다.",
+ "sourcesNote": "출처 48종 — 독일·유럽 심리운동 33종 · 한국 심리운동 5종 · 누리과정 재설계(예외) 원문 10종. 서지·원문 URL은 v3.2 마스터 목록(2026-12-29)의 출처키·출처·URL을 그대로 옮겼고, 수록·T3 적합 수치는 448행에서 집계했습니다.",
+ "flowIntro": "T3(4~7세) 아동의 검사 결과에서 지원이 필요한 세부요소를 고르고, 이 도감의 448선에서 16회기 활동을 골라 실행·관찰·재검사까지 이어 가는 흐름입니다. (v2.1 안내 ①~⑤를 v3.2 기준으로 갱신)"
 }
